@@ -2,4 +2,4 @@ This section describes hardware, equipment, and methods for creating an imaging 
 * Cameras
 * Triggers
 * Cables and switches
-* Towers
+* [Towers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Towers)
