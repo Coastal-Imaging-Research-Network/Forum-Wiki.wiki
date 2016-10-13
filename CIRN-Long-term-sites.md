@@ -1,4 +1,4 @@
 #Europe
-Senigallica Speculator (SGS)
-Senigallia, Italy
-Owner: Universita Politechnica delle Marche/U.S. Naval Research Laboratory
+Senigallica Speculator (SGS)  
+Senigallia, Italy  
+Owner: Universita Politechnica delle Marche/U.S. Naval Research Laboratory  
