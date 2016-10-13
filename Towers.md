@@ -1,5 +1,5 @@
 Here are some examples of temporary towers used to mount camera systems.  
-Towers can be purchased from [this website](http://www.tashtowers.com/tower-trailers.php )
+Towers can be purchased from [this vendor](http://www.tashtowers.com/tower-trailers.php )
 ![](https://cloud.githubusercontent.com/assets/22459629/19134477/1a847ae2-8b13-11e6-8d8d-8f6544254f58.png)  
 * From Jenna Brown, USGS
 ![](https://cloud.githubusercontent.com/assets/22459629/19134478/1e8b8ad6-8b13-11e6-813f-d2ac59d8fe9f.png)
