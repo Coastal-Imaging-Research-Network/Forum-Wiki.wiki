@@ -13,4 +13,9 @@
 >Workshops  
 
 [Imaging Systems](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Imaging-Systems)  
+>Cameras  
+>Cables and switches  
+>[Towers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Towers) 
+
+
 CIRN Wiki  
