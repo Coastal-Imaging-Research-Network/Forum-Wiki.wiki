@@ -1,0 +1,1 @@
+Here are some examples of temporary towers used to mount camera systems.
