@@ -1,8 +1,9 @@
 This section describes hardware, equipment, and methods for creating an imaging system
-* Cameras
-* Triggers
+* [Cameras](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cameras)  
+* [Lenses](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Lenses)  
+* [Triggers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Triggers)  
 * Cables and switches
 * [Towers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Towers)
 * Field of view calculations  
-* General workflow  
+* [General workflow](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/General workflow)   
   
