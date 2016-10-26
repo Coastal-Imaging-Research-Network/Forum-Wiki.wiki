@@ -2,3 +2,43 @@
 1. Senigallica Speculator (SGS)  
 Senigallia, Italy  
 Owner: Universita Politechnica delle Marche/U.S. Naval Research Laboratory  
+
+
+#New Zealand
+*[Cam-Era](https://www.niwa.co.nz/our-services/online-services/cam-era) is a project established in 1997 at the National Institute of Water and Atmospheric Research (NIWA) in Hamilton, NZ. It's development was separate but parallel to Argus at OSU. Similarities and differences exist in the methods and operational details, but the science is the same.
+Several Cam-Era observatories have been established, some privately owned and maintained while others have been made publicly available by generous regional councils (e.g. Waikato Regional Council). 
+
+1. Raglan Cam-Era  
+Raglan, New Zealand  
+Owner: Waikato Regional Council  
+Status: Established in 2007 and is still recording  
+Description: 2 cameras, [Raglan A](https://www.niwa.co.nz/our-science/coasts/tools-and-resources/cam-era/raglan-a) and [Raglan B](https://www.niwa.co.nz/our-science/coasts/tools-and-resources/cam-era/raglan-b) mounted approximately 98 m above msl on a building at the southern end of Ngarunui Beach and overlooking the beach, tidal inlet, and ebb-tidal delta.  
+Video images are captured at 2Hz for 20 minutes every half-hour of daylight. Video burst data is processed onsite and send to NIWA in Hamilton via ftp every night. Still images are posted online in near real-time.  
+Both cameras are 3.1MP Imagenex Lumenera's with 22.5mm Fujinon lenses. They are controlled by NIWA image capture software running on a Windows desktop mounted in the building. The process is completely automated, but is equipped with remote login for changes to the sampling schedule, and telephone-assisted restart capabilities.  
+The entire dataset of imagery is available through licensed agreement with Waikato Regional Council.  
+Recent scientific investigation using the Raglan Cam-Era data were performed by Karin Bryan, Rafael Guedes, Shawn Harrison, and more... 
+
+2. Tairua Cam-Era 
+Tairua, New Zealand  
+Owner: Waikato Regional Council 
+Status: Established in ? and is still recording  
+Description: 1 camera, [Tairua](https://www.niwa.co.nz/our-science/coasts/tools-and-resources/cam-era/tairua) mounted approximately high on Paku hill looking northward over Tairua beach.   
+Video images are captured at 2Hz for 20 minutes every half-hour of daylight. Video burst data is processed onsite and send to NIWA in Hamilton via ftp every night. Still images are posted online in near real-time.  
+<s>Both cameras are 3.1MP Imagenex Lumenera's with 22.5mm Fujinon lenses.</s> They are controlled by NIWA image capture software running on a Windows desktop mounted in the building. The process is completely automated, but is equipped with remote login for changes to the sampling schedule, and telephone-assisted restart capabilities.  
+The entire dataset of imagery is available through licensed agreement with Waikato Regional Council.  
+Recent scientific investigation using the Raglan Cam-Era data were performed by Karin Bryan, Rafael Guedes, Brice Blossier, Christopher Daly, and more...  
+
+3. Pauanui Cam-Era 
+Pauanui, New Zealand  
+Owner: Waikato Regional Council or NIWA?  
+Status: Established in ? and is still recording  
+
+4. New Brighton Pier  
+Christchurch, New Zealand  
+Owner: NIWA?  
+Status: Awaiting repair  
+
+
+
+
+
