@@ -22,7 +22,7 @@ Recent scientific investigation using the Raglan Cam-Era data were performed by 
 Tairua, New Zealand  
 Owner: Waikato Regional Council 
 Status: Established in ? and is still recording  
-Description: 1 camera, [Tairua](https://www.niwa.co.nz/our-science/coasts/tools-and-resources/cam-era/tairua) mounted approximately high on Paku hill looking northward over Tairua beach.   
+Description: 1 camera, [Tairua](https://www.niwa.co.nz/our-science/coasts/tools-and-resources/cam-era/tairua) mounted high on Paku hill looking northward over Tairua beach.   
 Video images are captured at 2Hz for 20 minutes every half-hour of daylight. Video burst data is processed onsite and send to NIWA in Hamilton via ftp every night. Still images are posted online in near real-time.  
 <s>Both cameras are 3.1MP Imagenex Lumenera's with 22.5mm Fujinon lenses.</s> They are controlled by NIWA image capture software running on a Windows desktop mounted in the building. The process is completely automated, but is equipped with remote login for changes to the sampling schedule, and telephone-assisted restart capabilities.  
 The entire dataset of imagery is available through licensed agreement with Waikato Regional Council.  
@@ -32,6 +32,8 @@ Recent scientific investigation using the Raglan Cam-Era data were performed by 
 Pauanui, New Zealand  
 Owner: Waikato Regional Council or NIWA?  
 Status: Established in ? and is still recording  
+Description: 2 cameras, [Pauanui North](https://www.niwa.co.nz/our-science/coasts/tools-and-resources/cam-era/pauanui-north) mounted high on Paku hill looking southward over the Tairua inlet and Pauanui beach, and [Pauanui South](https://www.niwa.co.nz/our-science/coasts/tools-and-resources/cam-era/pauanui-south) mounted of high on a coastal cliff looking northward over Pauanui beach.     
+Video images are captured at 2Hz for 20 minutes every half-hour of daylight. 
 
 4. New Brighton Pier  
 Christchurch, New Zealand  
