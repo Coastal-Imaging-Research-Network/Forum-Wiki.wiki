@@ -15,7 +15,9 @@
 [Imaging Systems](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Imaging-Systems)  
 >Cameras  
 >Cables and switches  
->[Towers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Towers) 
+>[Towers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Towers)   
+>Field of view calculations   
+>[General workflow](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/General workflow)   
 
 
 CIRN Wiki  
