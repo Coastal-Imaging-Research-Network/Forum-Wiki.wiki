@@ -13,7 +13,8 @@
 >Workshops  
 
 [Imaging Systems](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Imaging-Systems)  
->Cameras  
+>[Cameras](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cameras)    
+>[Lenses](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Lenses)    
 >Cables and switches  
 >[Towers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Towers)   
 >Field of view calculations   
