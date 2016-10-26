@@ -57,6 +57,11 @@ Local site owner: Water Research Laboratory, University of New South Wales
 Narrabeen, New South Wales, Australia  
 Local site owner: Water Research Laboratory, University of New South Wales  
 
+# New Zealand
+1. Muriwai  
+Muriwai Beach, Auckland Region, New Zealand  
+Local site owner: ???  
+
 # South America
 1. Site name (=link to site description page)  
 Location of site  
