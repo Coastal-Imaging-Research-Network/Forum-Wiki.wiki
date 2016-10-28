@@ -4,6 +4,8 @@ Workshop talks are located [here](ftp://cil-ftp.oce.orst.edu/pub/ArgusMeetings/2
 
 A summary document describing afternoon discussion the afternoon discussion section is located [here](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/2016-Argus-Workshop-Summary).
 
+Workshop paricipants
+
 It is likely that I mis-typed some of the links. Please let me know of errors at holman@coas.oregonstate.edu.
 
 Twelfth Argus Workshop
