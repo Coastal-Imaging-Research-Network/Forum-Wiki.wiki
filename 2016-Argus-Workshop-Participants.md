@@ -23,8 +23,8 @@ Plant, Nathaniel	USGS, St. Petersburg
 Rutten, Jantien	U. Utrecht  
 Senechal, Nadia	U. Bordeaux, France  
 Soldini, Luciano	Università Politecnica Delle Marche  
-Splinter, Kristen	Water Research Lab, Australia  
+Splinter, Kristen	University of New South Wales  
 Spore, Nick	USACE, FRF  
 Stanley, John	Oregon State University  
 Stockdon, Hilary	USGS, St. Petersburg  
-Turner, Ian	USNW  
+Turner, Ian	University of New South Wales  
