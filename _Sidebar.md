@@ -20,5 +20,5 @@
 >Field of view calculations   
 >[General workflow](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/General workflow)   
 
->Papers  
+>[Background papers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Background-Papers)  
 CIRN Wiki  
