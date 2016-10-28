@@ -11,6 +11,7 @@
 
 >CIRN Research  
 >[Workshops](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Workshops)  
+>>[2016](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/2016-Argus-Workshop)
 
 [Imaging Systems](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Imaging-Systems)  
 >[Cameras](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cameras)    
