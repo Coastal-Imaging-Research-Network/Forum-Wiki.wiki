@@ -10,7 +10,7 @@
 >>[CIRN short-term sites](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/CIRN-Short-term-sites)  
 
 >CIRN Research  
->Workshops  
+>[Workshops](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Workshops)  
 
 [Imaging Systems](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Imaging-Systems)  
 >[Cameras](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cameras)    
