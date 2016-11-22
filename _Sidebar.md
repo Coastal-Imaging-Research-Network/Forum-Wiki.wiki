@@ -17,7 +17,7 @@
 >[Cameras](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cameras)    
 >[Lenses](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Lenses)    
 >Cables and switches  
->[Towers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Towers)   
+>[Platforms](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Platforms)   
 >Field of view calculations   
 >[General workflow](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/General workflow)   
 
