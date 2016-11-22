@@ -1,6 +1,7 @@
 ### Brands
 * [Point Grey](https://www.ptgrey.com/): these come highly recommended by John Stanley. 
 * [Lumenera](https://www.lumenera.com/):  had good luck with these in NZ. 
+* [Allied Vision](https://www.alliedvision.com/en/digital-industrial-camera-solutions.html)
 
 
 ### Sensors
