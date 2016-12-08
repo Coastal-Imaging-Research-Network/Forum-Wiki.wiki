@@ -18,4 +18,7 @@ When selecting a camera, consider which type of interface will be appropriate fo
 * [USB 3.0](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/USB3)   
 * [FireWire](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/FireWire)  
 
+Also, consider your need for synchronization between multiple cameras. Some cameras are easier to establish a hardware trigger which can synchronize image capture between multiple cameras. Hardware triggers send a voltage signal to the camera(s) directly and tend to have timing accuracy on the order of microseconds rather than milliseconds typically achieved through software triggers. Point Grey offers a [technical document](https://www.ptgrey.com/KB/11052) on synchronizing their cameras with hardware triggers through built-in GPIO ports that may be helpful when getting started. Other solutions for cameras that don't have dedicated ports for hardware triggers have been found by members of the community, that utilize audio channels and GPS timestamps in post-processing. 
+
+
 
