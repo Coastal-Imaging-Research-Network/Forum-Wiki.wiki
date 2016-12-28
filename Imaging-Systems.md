@@ -6,4 +6,11 @@ This section describes hardware, equipment, and methods for creating an imaging 
 * [Towers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Towers)
 * Field of view calculations  
 * [General workflow](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/General workflow)   
+
+  
+* [CIRN Community Cookbook](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cookbook):
+Build your own observatory! Examples, hardware, software, workflow solutions from community members.
+
+  
+  
   
