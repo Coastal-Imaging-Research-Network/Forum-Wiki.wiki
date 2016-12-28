@@ -11,6 +11,27 @@ In the beginning of this project, my desire to build a camera trumped my actual 
 The location that I eventually want to install the system is a permanent steel-beam communications tower nearly 200' above ground level. The tower has other equipment installed which is powered and controlled via a server room at the tower's base. Internet connectivity is also available at the tower. The availability of power and internet reduce the constraints on the observatory build. In situations without access to power and cabled internet, this build could be modified to run from 12V DC power and a "MyFi" (4G) cellular data plan. Space in a server room also enables the build to run from a dedicated desktop/laptop computer, rather than trying to minimize the sapce requirements of the computer using something like a [Odriod XU4](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G143452239825). 
 I must admit that the idea of creating a self-supported tiny observatory is very attractive, but as this is my first time I chose to walk with _baby steps_. 
 
+### Plan
+<insert schematic diagram here>
+
+### Hardware
+Given that the camera(s) would eventually be mounted atop a 200'+ tower and controlled by a computer at the base of the tower, I chose a Gigabit-Ethernet ('GigE') camera. In contrast to USB3, in which signals deteriorate over distances beyond 5m, GigE is rated to transmit data over distances up to 100m through Cat5 or Cat6 ethernet cable. 
+
+John Stanley spoke highly of Point Grey cameras in general, and suggested that the Blackfly might be a good choice. I went with the 5MP color CCD version ([BFLY-PGE-50H5C-C ](https://www.ptgrey.com/blackfly-50-mp-color-gige-poe-sharp-rj32s4aa0dt)), but there are many other options available to suit your needs. 
+
+My eventual target was located between 1km and 3 km from the camera. To balance the demand for fine resolution and field of view, I decided to go with a 12.5 mm lens and hope to expand the field of view by using multiple cameras (ideally 3) with slightly-overlapping fields of view. After a lifetime of experience with building camera systems, John Stanley offered the advice: "Unless the lens says 'Fujinon', it's probably a problem lens." So I went with a Fujinon lense that fit my camera. 
+
+< THIS PAGE IS UNDER CONSTRUCTION!! Please come back soon... >  
+ 
+
+
+
+
+
+
+
+
+
 
 
 
