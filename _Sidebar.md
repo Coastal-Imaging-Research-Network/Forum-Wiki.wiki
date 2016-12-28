@@ -21,6 +21,7 @@
 >[Viewing Platforms](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Platforms)   
 >Field of view calculations   
 >[General workflow](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/General workflow)   
+>[Cookbook](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cookbook)   
 
 >[Background papers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Background-Papers)  
 CIRN Wiki  
