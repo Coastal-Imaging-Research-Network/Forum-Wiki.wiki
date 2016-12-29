@@ -1,13 +1,13 @@
 # Background  
-The motivation for designing my coastal video monitoring station was to establish a long-term video monitoring station for studying coastal, estuarine, and riverine processes at the Misa River mouth, in Senigallia, Italy. It was first deployed in July 2015, and we have had near continuous data collection since that time. I have deployed a similar 2-camera system at the Army Corps of Engineers Field in Duck, NC for month long deployments in October 2015 and 2016 to collect stereo video of breaking waves. 
+The motivation for designing my 4-camera coastal video monitoring station was to establish a long-term video monitoring station for studying coastal, estuarine, and riverine processes at the Misa River mouth, in Senigallia, Italy. It was first deployed in July 2015, and we have had near continuous data collection since that time. I have deployed a similar 2-camera system at the Army Corps of Engineers Field in Duck, NC for month long deployments in October 2015 and 2016 to collect stereo video of breaking waves. 
 
 Some of the hardware for the system is similar to Argus stations, but data collection is conducted differently. Unlike Argus, we save all video collected. Videos are post-processed using the Argus Database and CIL toolbox to produce typical Argus products including ortho-rectified snap shots, time exposure, brightest images, darkest images, and cBathy estimates of wave number and water depth.
 
 # Hardware  
 The following is a list of equipment for building a station:  
-5 outlets: 4 – 16 amp, 1 – 10 amp
-Power strip
-Power Over Ethernet (POE) switch
+* 5 outlets: 4 – 16 amp, 1 – 10 amp
+* Power strip
+* HP ProCurve2520G-8-POE network switch or other Power Over Ethernet (POE) switch
 * 2 – 8 TB USB3 hard drives
 * 4 Point Grey Grasshopper 3 cameras
 * 4 Fujinon CXXXXX 12.5 mm lenses
@@ -50,3 +50,51 @@ Power Over Ethernet (POE) switch
  * Open command prompt (type cmd at search prompt)
  * Type ipconfig /all at command prompt
  * IPv4 Address should be 192.168.10
+* Configure network switch if necessary
+ * Some switches are not configured for jumbo packet size (9000) so make adjustments if necessary
+ * Instruction for configuring HP ProCurve2520G-8-POE network switch  (add link)
+* Install Point Grey FlyCap2 software
+ * Log into Point Grey website
+ * Download FlyCapture 2.7.3.18 Viewer
+ * Follow Point Grey Grasshopper 3 user’s manual (add link)
+ * Cameras LED will blink once for static IP, twice for dynamic IP
+ * Set packet size, time stamp, 
+ * Save all changes as user defined changes 1 in the camera register, so that the cameras always know your new settings
+* Install JAI GigE Camera Driver
+ * Download at JAI website
+*Download updated wavelet compression filter from I/O Industries [website](www.ioindustries.com/xfer.html)because current wavelet compression does not work for Bayered images
+ * Get it from the Streams 7 Compression Filter section of the page
+ * Run the .exe in the .zip that you download to install the updated filter
+* Make a desktop short cut to Streams 7  
+* Set permissions to automatically run Streams 7 as an administrator
+ * Right click on shortcut
+ * Click advanced
+ * Check the run as administrator box
+* Make sure appropriate codecs are installed for export (add link to discussion of codecs)
+* Configure Windows updates to disable auto install, so it does not restart computer unexpectedly, but still let it auto download updates
+* Set Bios to auto start computer
+* Set screen saver to auto lock after 10 min
+* Set up task scheduler to ping an internet time server before starting to collect data
+ * From Start menu choose control panel
+ * Right click “System and Security”
+ * Right click “Administrative Tools”
+ * Double click “Task scheduler”
+ * In the right panel under “task scheduler library”, open the dropdown for “Microsoft”, “Windows”, click “time synchronization” to highlight
+ * Click “Properties” towards the bottom of the menu on the right panel
+ * Choose “Triggers” tab
+ * Default is "Weekly - Every Sunday at 1:00 am"
+ * Highlight that and click edit
+ * Fill in “daily” bubble on top of edit menu in the “settings” section
+ * Choose hour from the dropdown menu in the “repeat task every” part of the advanced settings in the dropdown menu
+ * Change the start time to 11:59:58, so it updates 2 seconds before data starts being collected
+ * Click OK
+* Set up auto login and a task to auto start Streams 7 when user logs in
+* If using wifi to transfer data, connect computer to wifi using second Ethernet card
+
+# I/O Industries Streams 7 software setup
+* Follow Streams 7 User’s manual
+
+
+ 
+
+
