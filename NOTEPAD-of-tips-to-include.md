@@ -1,22 +1,17 @@
 As I attempt to build my own 'home-made' Argus system, I often seek advice from John Stanley (who has a wealth of information from decades of experience). I aim to incorporate those tips into the wiki somewhere. However, until those tips find their way into the appropriate location, they will temporarily reside in this notepad. 
 
-Camera Settings:
-It ~~is important~~ _will make your life easier_ to ensure that the extrinsic parameters (e.g. camera geometry) remain constant throughout image capture activities. Obviously the camera position changes constantly when observing from a UAV platform, but post-processing requires greater effort to resolve the camera position. To help minimize changes to extrinsic parameters, use a fixed-focal length lens with fixed [aperture](https://en.wikipedia.org/wiki/Aperture). A constant aperture is achieved by fixing the iris (the diaphragm within the lens) to a particular f-stop aperture constrains the amount of light available to the camera sensor and will impact the images captured. John suggests fixing the iris at f8. (  
-I usually fix the iris at f8. The exposure (shutter) and gain are set by
-the software I use automatically. As things get darker I lengthen the
-exposure until it hits the limit I set (usually 0.1s) and then increase
-gain (which increases noise).
+## Camera Settings:
+It ~~is important~~ _will make your life easier_ to ensure that the extrinsic parameters (e.g. camera geometry) remain constant throughout image capture activities. Obviously the camera position changes constantly when observing from a UAV platform, but post-processing requires greater effort to resolve the camera position. To help minimize changes to extrinsic parameters, use a fixed-focal length lens with fixed [aperture](https://en.wikipedia.org/wiki/Aperture). A constant aperture is achieved by fixing the iris (the diaphragm within the lens), typically with a locking knob to prevent accidental adjustments. John suggests fixing the iris at f8. He lets the capture software automatically adjust exposure time and signal gain (within pre-specified limits) in order to improve appearance of the image digitally rather than by physically adjusting the iris. Digital changes to the image capture do not impact the camera geometry. 
+As things get darker (e.g. during overcast or low sun-angle) John lengthens the exposure until it hits the upper limit previously set (usually 0.1s) and then increases gain. Increasing gain increases noise, so it should not be done without specific need. Increasing exposure also decreases the image sharpness of moving targets (e.g. wave crests) - hence a relatively fast upper limit.
 
-> 2) Capture: What do you use to schedule image capture events? E.g. if
-> I want to collect 20min of video at 2fps every half hour? (BTW, at the
-> moment I'm using Win7 rather than linux). I assume that I can just use
-> the windows task scheduler with a batch script that controls FlyCap
-> recordings via command line, but have not had a close look yet.
+## Image Capture:
+There are many ways to control cameras in order to capture images. Many cameras come with proprietary API languages (e.g. Point Grey Blackfly cameras have FlyCapture2). However, depending on the type of camera interface (USB3, Firewire, GigE) there are also international standards established common for all camera makes. For example, GigE Vision is an interface standard and all cameras supporting GigE Vision interact the same way with software also supporting GigE Vision. The standard defines required elements for camera identification, control, and output. It uses Generic Interface for Cameras ('[GenICam](http://www.genicam.org)'), a programming interface for camera attribute control. 
 
-I don't know if FlyCap can do that. Never tried. You'll wind up with a
-long postprocessing step after you get a recording to get to the
-standard Argus products, and if you've compressed the recording (H.264
-or whatever) you'll lose resolution.
+John Stanley uses a program that he wrote called HOTM. 
+Some people use [Streams7](http://www.ioindustries.com/streams7.html), a commercially-available control software from I/O Industries. 
+And some people write project-specific capture routines with the camera API.
+ 
+
 
 > 3) Mounting: This camera is so tiny and the lens is much heavier. I
 > feel like it would be better to mount the lens to something using one
