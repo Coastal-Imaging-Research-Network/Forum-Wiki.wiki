@@ -93,6 +93,29 @@ The following is a list of equipment for building a station:
 
 # I/O Industries Streams 7 software setup
 * Follow Streams 7 User’s manual
+ * Set packet size on Ethernet card to jumbo frame size
+ * Make sure the jumbo packet size on POE switch, computer, and cameras are all compatible. You may have to adjust these to get data to pass through switch without dropping frames.
+ * Plug Streams 7 dongle into USB port
+ * Increase the memory in the Streams Administrator program from 750 MB to 3000 MB
+ * Install new wavelet compression filter unless it becomes standard in the program
+* Make a desktop short cut to Streams 7
+* Set permissions to automatically run Streams 7 as an administrator
+ * Right click on shortcut
+ * Click advanced 
+ * Check the run as administrator box
+* Set up streams to auto start script
+ * In script menu, set startup SDK/python applications
+ * Example Python script is: Houlrysnapsandvideo07201509.py
+
+# Camera setup
+* Attach lenses and polarizer
+* Connect cameras to POE switch
+* Connect POE switch to the computer
+* Connect GPIO cables to adapter on external trigger
+* Connect trigger to power supply
+
+
+
 
 
  
