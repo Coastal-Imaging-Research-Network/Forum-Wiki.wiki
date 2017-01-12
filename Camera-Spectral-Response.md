@@ -4,7 +4,7 @@ For the polarization system (multi-camera polarization detector), we've made a c
 
 Using an Ocean Optics S2000 spectrometer and a standard desk lamp (incandescant), I've been able to measure the spectral responses of several of the important components of the system, along with the source (sun). Below is the result of the investigation.
 
-image1
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/optics.jpg)
 
 The spectrum for the lens is an approximation, and is highly position dependent. (Since it focuses light on the S2000 sensor, it can have a transmittance greater than 100!) The total spectrum is simply the convolution of the individual parts. It is interesting to note that the IR cut filter cuts more UV than the protective UV filter does. 
 
