@@ -20,7 +20,7 @@ https://www.vision.caltech.edu/bouguetj/calib_doc/index.html.
 The package has extensive documentation.  However we will repeat the basis of the algorithm here.  
 
 The Caltech toolbox performs the calibration of a camera/lens system based on viewing a checkerboard target from a suite of viewing angles (for example, Figure 2).  Corners across the entire target are automatically detected based on user-clicked locations of four outside corners, always in the same order from the top-left determined in the first image.  Chose these enclosing corners such that full squares lie on the outside, not just small fractional parts of squares.
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/checkerboard.png)
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/checkerBoard.jpg)
 
 _Figure 2.  Checkerboard target for camera calibration.  Roughly 20 images should be collected from a wide range of viewing angles.  The bolts in the center helped keep the target flat and did not interfere with the analysis._
 
