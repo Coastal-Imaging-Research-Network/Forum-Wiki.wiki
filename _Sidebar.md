@@ -16,7 +16,7 @@
 
 [Imaging Systems](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Imaging-Systems)  
 >[Cameras](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cameras)    
->>Camera spectral response
+>>[Camera spectral response](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Camera-Spectral-Response)
 >[Lenses](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Lenses)    
 >Cables and switches  
 >[Viewing Platforms](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Platforms)   
