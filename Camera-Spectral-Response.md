@@ -10,4 +10,4 @@ The spectrum for the lens is an approximation, and is highly position dependent.
 
 Now, what does the solar spectrum look like? The next plot shows the solar spectrum, in arbitrary units relative to 100%, the total transmittance from the previous plot, and the resulting convolution.
 
-image 2
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/through.jpg)
