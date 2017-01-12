@@ -41,6 +41,10 @@ The five coefficients in the kc vector are listed as returned by the Caltech too
 Once the Caltech toolbox has been downloaded it is run in matlab by typing calib_gui.  The steps generally follow the flow in the calibration toolbox window and are well described in the toolbox documentation.  We have loaded a demo set of 30 images here that you can use for testing the method.  These are for the 4000 x 2250 (9 MPixels) snapshot mode for a Phantom 3 Professional quadcopter.  The target checkerboard has 6 cm squares (from the toolbox, printed locally and mounted on stiff cardboard).  The center squares have a pattern of three circles that allow you to identify target orientation in snapshots.  For comparison, I found the following answers:
 
 Fc = [2309.1, 2306.8];		% U and V focal length, in pixels
+
 Cc = [2006.0, 1156.7];		% principal point, in pixels
+
 Alpha_c = 0;				% skewness of axes – set to 0 by inputs
+
 Kc = [-0.0204, 0.0124, 0.0075, 0.0012, 0] % last element forced to zero
+
