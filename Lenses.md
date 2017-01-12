@@ -8,3 +8,6 @@ Here are links to some frequently used lenses:
 Vignetting occurs when the lens size is smaller than the chip on the camera. See the example of vignetting below.  
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/fullResVignetting.png)
 
+# Lens Distortion
+The photogrammetric relationships used to convert between image and world coordinates or into other image configurations like rectifications are based on the perfect pin-hole camera model.  However, all camera-lens combinations have some amount of lens distortion that must be compensated for.  This is done through lens calibration.  Figure 1 shows an example of an image with extreme barrel distortion collected using a DJI Phantom 2 (Vision Plus), typical also of many GoPro images.
+
