@@ -14,3 +14,10 @@ The photogrammetric relationships used to convert between image and world coordi
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/DJI00343.png)
 
 _Figure 1.  Example snap from a Phantom 2 with a great deal of barrel distortion.  Note how curved the horizon is.  Distortion scales with distance from the image center so the pier looks straighter than the horizon because it is mostly closer to the image center._
+
+An advanced and free software package for dealing with lens distortion has been created by Jean-Yves Bouguet of Caltech and can be found by googling ‘Caltech lens distortion’ or using the link 
+https://www.vision.caltech.edu/bouguetj/calib_doc/index.html.
+
+The package has extensive documentation.  However we will repeat the basis of the algorithm here.  
+
+The Caltech toolbox performs the calibration of a camera/lens system based on viewing a checkerboard target from a suite of viewing angles (for example, Figure 2).  Corners across the entire target are automatically detected based on user-clicked locations of four outside corners, always in the same order from the top-left determined in the first image.  Chose these enclosing corners such that full squares lie on the outside, not just small fractional parts of squares.
