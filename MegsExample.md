@@ -137,7 +137,10 @@ _Example screenshot from Point Grey GigE Configurator_
  * Flea 3 is GB
 * Set Trigger mode to 14 on Trigger/Strobe menu
 * Save changes to camera registry user defined 1 in “Advanced Camera Settings”
-
+* Make sure JAI filter driver is checked on start-computer-network, right click properties, change adapter settings, right click local area connection, properties, check JAI filter driver, uncheck point grey filter driver
+* Open JAI driver
+* Test running all four cameras in JAI driver
+* Open Streams 7 as an administrator – see user’s guide for creating a new video library adding new devices
 
  
 
