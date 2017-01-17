@@ -109,17 +109,34 @@ The following is a list of equipment for building a station:
 
 # Camera setup
 * Attach lenses and polarizer
+* Set aperature on lens to F8
 * Connect cameras to POE switch
 * Connect POE switch to the computer
 * Connect GPIO cables to adapter on external trigger
 * Connect trigger to power supply
 
 # Controlling camera
-* Open Point Grey GigE configurator  
+* Open Point Grey GigE Configurator  
  * Set IP addresses on camera and Ethernet card so that they are on the same network
  * If cameras are not on same network as the card, you can’t see the camera
-
-
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/settingNewCameraConfig.PNG)
+_Example screenshot from Point Grey GigE Configurator_  
+ * Start Point Grey Flycap2
+ * Adjust packet size and packet delay. Typically, use "jumbo" packet size of 9000, but it depends on switch. For example,  
+  * Grasshopper 3: 9000 packet size and 35,000 packet delay in Advanced camera settings
+  * Some switches don't support the full 9000 packet size, had adjust packet size to 8800
+  * For two Fleas running on an inexpensive switch: packet size = 5300, packet delay = 5000, results in bandwidth of 19 MB/s  
+ * Set range on shutter and exposure, gain on camera settings. Here are some example settings:
+  * Shutter = 40 ms, Exposure = auto, Gain = auto
+  * Set everything to auto, but shutter range in advanced camera settings is 1 to 400 ms
+*Set output to raw 8, by choosing this setting PG Flycapture documentation says: “Raw is a pixel format where image data is Bayer RAW untouched by any on board processing. Selecting a Raw format bypasses the FPGA/color core which disables image processing, such as gamma/LUT and color encoding, but allows for faster frame rates.”  
+* Set custom video mode to Max image size
+* Bayer pattern – need to check in registry because it varies with camera model (p75 of Grasshopper 3 user’s manual). To check go to the camera register and type 1040 into register and press “Read Register”
+ * Values: 52 = R, 47 = G, 42 = B
+ * Grasshopper 3 is RG
+ * Flea 3 is GB
+* Set Trigger mode to 14 on Trigger/Strobe menu
+* Save changes to camera registry user defined 1 in “Advanced Camera Settings”
 
 
  
