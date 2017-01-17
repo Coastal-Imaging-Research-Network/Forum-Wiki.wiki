@@ -114,6 +114,10 @@ The following is a list of equipment for building a station:
 * Connect GPIO cables to adapter on external trigger
 * Connect trigger to power supply
 
+# Controlling camera
+* Open Point Grey GigE configurator  
+ * Set IP addresses on camera and Ethernet card so that they are on the same network
+ * If cameras are not on same network as the card, you can’t see the camera
 
 
 
