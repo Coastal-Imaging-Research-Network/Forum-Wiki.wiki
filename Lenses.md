@@ -28,7 +28,7 @@ The algorithm solves for both the distortion coefficients of the lens and the in
 
 While we normally measure image coordinates in pixels from the top left image corner, [U, V], distortion is based on normalized measures equivalent to tangent of the angle away from the focal point, i.e. x = (U-U0)/fU and y = (V-V0)/fV, where [U0,V0] are the pixel coordinates of the image center and [fU, fV] are the two components of the focal length, in pixels.  If we denote undistorted (pinhole) coordinates as Xu = [xu; yu] and the distorted coordinates as Xd = [xd; yd], and we measure the radial distance of any point from the principal point as r, where r2 = xu2+yu2, then the distorted coordinates could be found as 
 
- 	(1)
+ ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/equation1.tiff)	(1)
 
 where 
 
