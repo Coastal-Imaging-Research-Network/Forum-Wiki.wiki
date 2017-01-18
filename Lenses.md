@@ -52,6 +52,7 @@ Kc = [-0.0204, 0.0124, 0.0075, 0.0012, 0] % last element forced to zero
 
 ## Implementation: ##
 In the CIL, lens distortion data are stored in a database and are easily called.  For our initial CIRN toolboxes, we have manually entered the information into an expected structure called a Lens Calibration Profile (name taken from structure from motion work).  An example, makeLCPP3 is included in the UAV toolbox and corresponds to an example DJI Phantom Professional 3 (P3P) quadcopter (the same images as are included in this lens distortion tutorial).  The P3P allows image collection in five different modes, each with a different image size, hence covering different areas of the imaging chip.  Thus, an LCP file is needed for any imaging type that you plan to analyze (i.e. you need to run the Caltech analysis for each imaging type and keep track of the different results).  The routine makeLCPP3 allows for two different imaging modes that I have used and makes the decision of which is used based on the size of the input image, NU (number of columns) and NV (number of rows).
+
 An example of the structure is shown below (the 4K video mode from the P3P).
 
             lcp.NU = 3840;	            % number of pixel columns
