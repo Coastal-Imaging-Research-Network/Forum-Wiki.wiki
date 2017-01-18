@@ -49,3 +49,28 @@ Cc = [2006.0, 1156.7];		% principal point, in pixels
 Alpha_c = 0;				% skewness of axes – set to 0 by inputs
 
 Kc = [-0.0204, 0.0124, 0.0075, 0.0012, 0] % last element forced to zero
+
+# Implementation: ##
+In the CIL, lens distortion data are stored in a database and are easily called.  For our initial CIRN toolboxes, we have manually entered the information into an expected structure called a Lens Calibration Profile (name taken from structure from motion work).  An example, makeLCPP3 is included in the UAV toolbox and corresponds to an example DJI Phantom Professional 3 (P3P) quadcopter (the same images as are included in this lens distortion tutorial).  The P3P allows image collection in five different modes, each with a different image size, hence covering different areas of the imaging chip.  Thus, an LCP file is needed for any imaging type that you plan to analyze (i.e. you need to run the Caltech analysis for each imaging type and keep track of the different results).  The routine makeLCPP3 allows for two different imaging modes that I have used and makes the decision of which is used based on the size of the input image, NU (number of columns) and NV (number of rows).
+An example of the structure is shown below (the 4K video mode from the P3P).
+
+            lcp.NU = 3840;	            % number of pixel columns
+            lcp.NV = 2160;             % number of pixel rows
+            lcp.c0U = 1957.13;       % two components of principal point 
+            lcp.c0V = 1088.21;
+            lcp.fx = 2298.59;           % two components of focal length (in pixels)
+            lcp.fy = 2310.87;
+            lcp.d1 = -0.14185;        % radial distortion coefficients.  Same as kc(1, 3 and 5)
+            lcp.d2 =  0.11168;
+            lcp.d3 = 0.0;
+            lcp.t1 = 0.00369;           % tangential distortion coefficients.  Same as kc(2, 4)
+            lcp.t2 = 0.002314;
+            lcp.r = 0:0.001:1.5;       % the rest is needed for processing distortion
+            lcp = makeRadDist(lcp);
+            lcp = makeTangDist(lcp);    % add tangential dist template
+
+The final three lines compute functional forms of the distortion as a function of radius, lcp.r, to simplify the later computation of distortion.
+
+Implementation of distortion removal (for geometry purposes) or un-distortion (to determine where computed pixel location should lie in a sampled image) are carried out using routines DJIDistort.m and DJIUndistort.m, located in the UAV toolbox.  At this stage these names are overly specific to UAV work.  This is because we need to better clarify distortion strategies in the CIL and in CIRN.  
+
+There is sometimes confusion about whether to use distort or undistort.  For example, to create an undistorted rectification from an image, you end up using distort, not undistort.  The reason is simple.  The ideal rectification is designed as a set of world xyz points (usually a matrix of xy points with z set to 0 or tide level).  The image intensities in this designed array are found by interpolation into an oblique image by first finding the corresponding location of the xyz point in terms of distorted UV coordinates.  
