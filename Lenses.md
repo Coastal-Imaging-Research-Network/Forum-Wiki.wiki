@@ -32,7 +32,7 @@ While we normally measure image coordinates in pixels from the top left image co
 
 where 
 
-	 	(2)
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/equation2LensDistortion.tiff)	 	(2)
 
 Equation (2) represents the tangential correction, usually a negligible correction.  Equation (1) adds this to the radial correction, the main part of lens distortion.
 
