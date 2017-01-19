@@ -70,7 +70,7 @@ An example of the structure is shown below (the 4K video mode from the P3P).
             lcp = makeRadDist(lcp);
             lcp = makeTangDist(lcp);    % add tangential dist template
 
-The final three lines compute functional forms of the distortion as a function of radius, lcp.r, to simplify the later computation of distortion.
+The final three lines compute functional forms of the distortion as a function of radius, lcp.r, to simplify the later computation of distortion.  makeRadDist and makeTangDist pre-compute needed parts of the distortion equations above, saving results as part of the lcp structure.  In fact, lcp.r is overwritten in makeRadDist.m so should be removed from makeLCPP3.m (test this).
 
 Implementation of distortion removal (for geometry purposes) or un-distortion (to determine where computed pixel location should lie in a sampled image) are carried out using routines DJIDistort.m and DJIUndistort.m, located in the UAV toolbox.  At this stage these names are overly specific to UAV work.  This is because we need to better clarify distortion strategies in the CIL and in CIRN.  
 
