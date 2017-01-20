@@ -25,6 +25,8 @@
 >[Cookbook](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cookbook)   
 
 Data Processing  
+>[Coding Standards](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Coding Standards)   
+
 >[GitHub Cheat Sheet](https://github.com/FRF-Remote-Sensing/Projects/wiki/Git-Cheat-Sheet#copy-repository-from-github-onto-my-computer-for-the-first-time)  
 
 [Background papers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Background-Papers)  
