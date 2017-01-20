@@ -1,7 +1,5 @@
 Welcome to the Coastal-Imaging-Research-Network Wiki!
 
-The Coastal Imaging Research Network (CIRN) Wiki offers a reference for those interested in code that was originally developed in the Coastal Imaging Lab at [Oregon State University](http://oregonstate.edu/). Content for this website is supplied by the CIRN community users and developers. If you are new to CIRN, read the [about CIRN](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/About-CIRN) page. If you want to know more about the Argus website, read the chapter where can I find... ? (add link).
+The Coastal Imaging Research Network (CIRN) Wiki is intended to serve as a reference for those interested in coastal imaging.  Much of the original code was developed in the Coastal Imaging Lab at [Oregon State University](http://oregonstate.edu/), but the content will expand with participation of a growing community of users and developers.  If you are new to CIRN, read the [about CIRN](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/About-CIRN) page. 
 
-Here is a list of available topics:
-
-(add structure of wiki here with links following Argus community wiki example)
+The CIRN Wiki is organized into toolboxes (top level).  Much of the discussion will take place on wiki pages (click wiki icon) within those pages.  General discussion and reference material is contained in this Wiki forum and is organized according to the contents shown on the right.  
