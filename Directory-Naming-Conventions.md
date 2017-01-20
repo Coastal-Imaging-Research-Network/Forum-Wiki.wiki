@@ -25,6 +25,6 @@ is a merged brightest image from May 29 at 14:00:-3 GMT (~0900 EST or 1000 EDT).
 
 {The current format may be ‘imagesc(XYZ(:,1), XYZ(:,2), RAW)}
 
-
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/codingAndDocumentationStandards/Figure1.png)
 Figure 1.  Merged snapshot showing the fields of view of the six primary cameras installed during the upgrade to argus02b in 2015.  
 
