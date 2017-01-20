@@ -33,5 +33,8 @@ Pixel arrays can be designed to span any number of cameras. Pixel time series ca
 
 Examples of the four generations of Argus images are shown below from the FRF, the longest running Argus station.  In addition to the great advantages of using increasingly robust operating systems, the image quality has also greatly improved.
 
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/fourGenerationsOfArgusSnaps.tiff)
+
+Figure 2.  Four generations of Argus snaps from the FRF at Duck, NC.  The dune is much wider in early images than at present.
 
 In 2013, the CIL began using better Firewire cameras with a pixel resolution of 2048 by 2448.  These were first installed at Cape Disappointment overlooking the mouth of the Columbia River where sampling to extreme distances (close to the horizon) was required.  These stations are not considered to be a new generation but clearly continue the evolution of image acquisition.
