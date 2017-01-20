@@ -37,4 +37,4 @@ Examples of the four generations of Argus images are shown below from the FRF, t
 
 Figure 2.  Four generations of Argus snaps from the FRF at Duck, NC.  The dune is much wider in early images than at present.
 
-In 2013, the CIL began using better Firewire cameras with a pixel resolution of 2048 by 2448.  These were first installed at Cape Disappointment overlooking the mouth of the Columbia River where sampling to extreme distances (close to the horizon) was required.  These stations are not considered to be a new generation but clearly continue the evolution of image acquisition.
+In 2013, the CIL began using better Firewire cameras with a pixel resolution of 2048 by 2448.  These were first installed at Cape Disappointment overlooking the mouth of the Columbia River where sampling to extreme distances (close to the horizon) was required.  These stations are not considered to be a new generation but clearly continue the evolution of image acquisition.  Development continues with new GigE cameras now being installed.  One of the purposes of this wiki is to host an open discussion of these developments.
