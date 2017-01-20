@@ -26,6 +26,8 @@
 
 Data Processing  
 >[Coding Standards](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Coding Standards)   
+>>[Directory Naming](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Directory Naming Conventions)   
+>>[File Naming](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/File Naming Conventions)   
 
 >[GitHub Cheat Sheet](https://github.com/FRF-Remote-Sensing/Projects/wiki/Git-Cheat-Sheet#copy-repository-from-github-onto-my-computer-for-the-first-time)  
 
