@@ -3,7 +3,7 @@
 Location of site: Newport, Oregon  
 Local site owner: OSU
 
-2. Field Research Facility (add link to site info  
+2. [Field Research Facility] (http://frf.usace.army.mil/)  
 Location of site: Duck, NC  
 Local site owner: U.S. Army Corps of Engineers  
 
