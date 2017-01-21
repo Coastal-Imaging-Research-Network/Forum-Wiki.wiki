@@ -17,6 +17,7 @@ For example, images for the recent Duck Argus station (called 'argus02b') for C2
 Within that structure, Argus files are named using a long (and useful) convention of 
 
 {epochTime longHumanTimeDate stationString cameraString imageTypeString fileFormat}.  
+
 For example:
 
 1425294001.Mon.Mar.02_11_00_01.GMT.2015.argus02b.c1.timex.jpg.
