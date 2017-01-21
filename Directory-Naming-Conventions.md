@@ -6,11 +6,16 @@ Thus if you expect to collect more than a few short sets of data, it is well wor
 
 Data are stored on the CIL ftp site, cil-ftp.coas.oregonstate.edu and can be downloaded using normal anonymous ftp (with a valid RFC822 format email address as the password).  The decision to store on an ftp server was intentional - we wanted other scientists to be able to download data of interest without our help.  
 
-Data for any Argus station is organized using the following algorithm,  /ftp/pub/site/year/camera/day/file.  For example, images for the recent Duck Argus station (called 'argus02b') for C2 of March 2, 2015 would be located in /ftp/pub/argus02b/2015/c2/062_Mar.02.  
+Data for any Argus station is organized using the following algorithm,  /ftp/pub/site/year/camera/day/file.  For example, images for the recent Duck Argus station (called 'argus02b') for C2 of March 2, 2015 would be located in 
+/ftp/pub/argus02b/2015/c2/062_Mar.02.  
 
 Within that structure, Argus files are named using a long (and useful) convention of 
-{epochTime longHumanTimeDate stationString cameraString imageTypeString fileFormat}.  For example:
+
+{epochTime longHumanTimeDate stationString cameraString imageTypeString fileFormat}.  
+For example:
+
 1425294001.Mon.Mar.02_11_00_01.GMT.2015.argus02b.c1.timex.jpg.
+
 is a time exposure image for camera C1 collected on March 2, 2015 at 11:00:01 GMT.  All Argus data are saved in GMT (because we have stations in many time zones).  Note that images also have timestamp and other information imprinted on the top and bottom borders.  These are written in local standard time (note that merged images stored as camera “Cx” are only listed in GMT time – more on Cx below).  Be careful to not confuse these (image stamp in EST, filename in GMT = EST+5 for Duck).  Our primary time reference is epoch time, a computer standard that is the number of seconds since January 1, 1970 (GMT).  This is the 10-digit leading number in the filename.  Routines to convert between epoch to matlab’s datenum are part of the CIRN repositories (epoch2Matlab and matlab2Epoch).  
 
 Six types of images are collected:
