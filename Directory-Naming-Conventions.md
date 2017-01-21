@@ -6,7 +6,12 @@ Thus if you expect to collect more than a few short sets of data, it is well wor
 
 Data are stored on the CIL ftp site, cil-ftp.coas.oregonstate.edu and can be downloaded using normal anonymous ftp (with a valid RFC822 format email address as the password).  The decision to store on an ftp server was intentional - we wanted other scientists to be able to download data of interest without our help.  
 
-Data for any Argus station is organized using the following algorithm,  /ftp/pub/site/year/camera/day/file.  For example, images for the recent Duck Argus station (called 'argus02b') for C2 of March 2, 2015 would be located in 
+Data for any Argus station is organized using the following algorithm,  
+
+/ftp/pub/site/year/camera/day/file.  
+
+For example, images for the recent Duck Argus station (called 'argus02b') for C2 of March 2, 2015 would be located in 
+
 /ftp/pub/argus02b/2015/c2/062_Mar.02.  
 
 Within that structure, Argus files are named using a long (and useful) convention of 
