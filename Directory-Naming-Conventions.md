@@ -22,12 +22,17 @@ Six types of images are collected:
 •	Rundark  - darkest computing using a running average algorithm to suppress noise
 In addition, daytimex images average all of the timex images for a day.
 
-Merged images like Figure 1, are automatically processed and are stored as camera Cx using the same naming conventions but with an additional suffix ‘merge’.  For example, 
+## The cx Directory
+Data direct from the Argus station are stored under the corresponding camera directory, for example c1 or c5.  This includes all of the above image products that are saved as oblique images, as well as time stacks.  However processed data often involves multiple cameras.  By convention, these products are stored in a virtual camera directory called cx.  Examples of these products included rectified maps computed by merging and remapping oblique images from multiple cameras, or more sophisticated analysis products from cBathy or vBar calculations.  
+
+Merged images like Figure 1, are automatically processed and use the same naming conventions as above but with an additional suffix ‘merge’.  For example, 
 	1432908003.Fri.May.29_14_00_03.GMT.2015.argus02b.cx.bright.merge.png
 is a merged brightest image from May 29 at 14:00:-3 GMT (~0900 EST or 1000 EDT).  These are stored as png images.  Note that the merged image data are also stored as .mat files so you can create your own figures, for example using
 ‘imagesc(y,x,I)’.  
 
 {The current format may be ‘imagesc(XYZ(:,1), XYZ(:,2), RAW)}
+
+Examples of processed pixel instruments include cBathy, vBar and runup which replaces timeTypeString above.  More information of pixel instruments will be added to the wiki later.
 
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/codingAndDocumentationStandards/Figure1.png)
 Figure 1.  Merged snapshot showing the fields of view of the six primary cameras installed during the upgrade to argus02b in 2015.  
