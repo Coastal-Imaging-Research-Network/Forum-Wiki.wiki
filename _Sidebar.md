@@ -24,9 +24,10 @@
 >[Cookbook](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cookbook)   
 
 Data Processing  
->[Coding Standards](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Coding Standards)   
->>[Directory Naming](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Directory Naming Conventions)   
+>[Coding Conventions](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Coding Standards)   
 >>[File Naming](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/File Naming Conventions)   
+>>[Directory Naming](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Directory Naming Conventions)   
+>>[Time Conventions](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Time Conventions)   
 
 >[GitHub Cheat Sheet](https://github.com/FRF-Remote-Sensing/Projects/wiki/Git-Cheat-Sheet#copy-repository-from-github-onto-my-computer-for-the-first-time)  
 
