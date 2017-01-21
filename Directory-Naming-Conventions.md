@@ -25,12 +25,13 @@ For example:
 is a time exposure image for camera C1 collected on March 2, 2015 at 11:00:01 GMT.  All Argus data are saved in GMT (because we have stations in many time zones).  Note that images also have timestamp and other information imprinted on the top and bottom borders.  These are written in local standard time (note that merged images stored as camera “Cx” are only listed in GMT time – more on Cx below).  Be careful to not confuse these (image stamp in EST, filename in GMT = EST+5 for Duck).  Our primary time reference is epoch time, a computer standard that is the number of seconds since January 1, 1970 (GMT).  This is the 10-digit leading number in the filename.  Routines to convert between epoch to matlab’s datenum are part of the CIRN repositories (epoch2Matlab and matlab2Epoch).  
 
 Six types of images are collected:
-•	Snapshot 
-•	Timex – average of 2Hz frames collected over ten-minute period
-•	Var 	– standard deviation of same image sample 
-•	Bright 	– brightest that each pixel gets over the same period
-•	Dark	- darkest that each pixel gets over the same period
-•	Rundark  - darkest computing using a running average algorithm to suppress noise
+##•	Snapshot 
+##•	Timex – average of 2Hz frames collected over ten-minute period
+##•	Var 	– standard deviation of same image sample 
+##•	Bright 	– brightest that each pixel gets over the same period
+##•	Dark	- darkest that each pixel gets over the same period
+##•	Rundark  - darkest computing using a running average algorithm to suppress noise
+
 In addition, daytimex images average all of the timex images for a day.
 
 ## The cx Directory
