@@ -14,8 +14,10 @@ The video camera is mounted on the roof of a local 6-story hotel, where there is
 
 # Software
 
-* Streams7 by IO Industries and Python script
-* Windows
-
+* Camera Control: Streams7 by IO Industries and Python script
+* Image Processing: batch script to run a Matlab executable, automated using Windows Task Manager
+* Data Transfer: batch script, automated using Windows Task Manager
+* Image Post-Processing: Matlab executable, automated using Windows Task Manager
 
 # Workflow
+
