@@ -1,7 +1,0 @@
-# Background
-
-# Hardware
-
-# Software
-
-# Workflow
