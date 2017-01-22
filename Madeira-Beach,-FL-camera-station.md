@@ -6,18 +6,34 @@ The camera station began operating continuously in January 2017. Videos are coll
 
 # Hardware
 
-The video camera is mounted on the roof of a local 6-story hotel, where there is a power outlet and ethernet access. The camera is located in a temperature-controlled elevator room on the ground floor of the hotel, where it is connected to the roof-ethernet.
+The video camera is mounted on the roof of a local 6-story hotel, and the computer is located in a temperature-controlled elevator-control room on the ground floor of the hotel. On the roof, there is an electrical outlet to power the camera and an ethernet port that connects to the elevator room, and in the elevator-control room there is a LAN connection.
 
-* Video Camera: Prosilica GT 3400C by Allied Vision Technologies  
-* Camera Lens: Fujinon 12.5mm  
-* Computer: Cappuccino Echo77FW PC  
+* **Video Camera:** Prosilica GT 3400C GigE camera by Allied Vision Technologies  
+* **Camera Lens:** Fujinon 12.5mm  
+* **Computer:** Cappuccino Echo77FW PC running Windows 7
+* **Camera Mount:** ballast weighted, non-penetrating mount with vertical mast, connected to horizontal arm supporting the camera within a Pelco weather-proof housing
 
 # Software
 
-* Camera Control: Streams7 by IO Industries and Python script
-* Image Processing: batch script to run a Matlab executable, automated using Windows Task Manager
-* Data Transfer: batch script, automated using Windows Task Manager
-* Image Post-Processing: Matlab executable, automated using Windows Task Manager
+### Camera Control: 
+* GoToMyPC (for remote control)
+
+### Image Collection:
+* Streams7 by IO Industries  
+* Python script  
+
+### Image Processing: 
+* batch script 
+* Matlab executable 
+* Windows Task Manager (for automation) 
+
+### Data Transfer: 
+* batch script 
+* Windows Task Manager (for automation) 
+
+### Image Post-Processing: 
+* Matlab executable 
+* Windows Task Manager (for automation) 
 
 # Workflow
 
