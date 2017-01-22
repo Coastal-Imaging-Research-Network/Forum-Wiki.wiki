@@ -8,9 +8,9 @@ The camera station began operating continuously in January 2017. Videos are coll
 
 The video camera is mounted on the roof of a local 6-story hotel, where there is a power outlet and ethernet access. The camera is located in a temperature-controlled elevator room on the ground floor of the hotel, where it is connected to the roof-ethernet.
 
-Video Camera	Prosilica GT 3400C by Allied Vision Technologies
-Camera Lens     Fujinon 12.5mm 
-Computer	Cappuccino Echo77FW PC
+* Video Camera: Prosilica GT 3400C by Allied Vision Technologies  
+* Camera Lens: Fujinon 12.5mm  
+* Computer: Cappuccino Echo77FW PC  
 
 # Software
 
