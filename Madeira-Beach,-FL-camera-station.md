@@ -14,4 +14,8 @@ The video camera is mounted on the roof of a local 6-story hotel, where there is
 
 # Software
 
+* Streams7 by IO Industries and Python script
+* Windows
+
+
 # Workflow
