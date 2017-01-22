@@ -2,7 +2,7 @@
 
 This coastal video monitoring station was installed by the U.S. Geological Survey (USGS) to collect observations that will improve our understanding of coastal change. These observations will be used to evaluate and develop computer models for predicting coastal water levels driven by surge and waves, which are used by the USGS to identify the vulnerability of our coasts to flooding and erosion during storm events.
 
-The camera station began operating continuously in January 2017. Videos are collected for 17-minutes at the beginning of every daylight hour and processed on site to produce standard Argus products (snapshot, time-exposure, time-variance, brightest and darkest images, and runup timestacks). These image products are then sent to our server to be post-processed to create ortho-rectified image products and to extract runup timeseries. After processing, the original videos are not saved due to data storage and transfer limits between the local camera computer and the server.
+The camera station began operating continuously in January 2017. Videos are collected for 17-minutes at the beginning of every daylight hour and are processed on site to produce standard Argus products (snapshot, time-exposure, time-variance, brightest and darkest images, and runup timestacks). These image products are then sent to our server to be post-processed to create ortho-rectified image products and to extract runup timeseries. After processing, the original videos are not saved due to data storage and transfer limits between the local camera computer and the server.
 
 # Hardware
 
@@ -37,3 +37,22 @@ The video camera is mounted on the roof of a local 6-story hotel, and the comput
 
 # Workflow
 
+### Computer Set-up
+
+* log-in as Administrator 
+* set-up GoToMyPC 
+* set computer to NOT sleep 
+* disable Auto Install so computer does not automatically restart 
+* set computer to auto-restart after system failure/power outage 
+* set computer time to GMT 
+* set-up time synchronization with internet time server (run Tardis with Windows Task Manager)
+
+### Video Camera Set-up
+
+### Image Collection
+
+### Image Processing
+
+### Data Transfer
+
+### Post-Processing
