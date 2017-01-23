@@ -1,4 +1,4 @@
-Argus measurement capabilities require good control of time and space.  While spatial control and image geometry solution occupies a lot of research focus, understanding time standards is also very important.  Argus must be accurate to small fractions of a second in order to be synchronous with other instruments and much be organized in a way that works for decades over multiple time zones.
+Argus measurement capabilities require good control of time and space.  While spatial control and image geometry solution occupies a lot of research focus, understanding time standards is also very important.  Argus must be accurate to small fractions of a second in order to be synchronous with other instruments and must be organized in a way that works for decades over multiple time zones.
 
 Common time standards might be local time, matlab's datenum, and epoch time.
 
