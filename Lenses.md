@@ -6,11 +6,11 @@ Here are links to some frequently used lenses:
 
 # Vignetting
 Vignetting occurs when the lens size is smaller than the chip on the camera. See the example of vignetting below.  
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/fullResVignetting.png)
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/webResVignetting.png)
 
 # Lens Distortion
 The photogrammetric relationships used to convert between image and world coordinates or into other image configurations like rectifications are based on the perfect pin-hole camera model.  However, all camera-lens combinations have some amount of lens distortion that must be compensated for.  This is done through lens calibration.  Figure 1 shows an example of an image with extreme barrel distortion collected using a DJI Phantom 2 (Vision Plus), typical also of many GoPro images.
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/DJI00343.png)
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/weResDJI00343.png)
 
 _Figure 1.  Example snap from a Phantom 2 with a great deal of barrel distortion.  Note how curved the horizon is.  Distortion scales with distance from the image center so the pier looks straighter than the horizon because it is mostly closer to the image center._
 
@@ -28,11 +28,11 @@ The algorithm solves for both the distortion coefficients of the lens and the in
 
 While we normally measure image coordinates in pixels from the top left image corner, [U, V], distortion is based on normalized measures equivalent to tangent of the angle away from the focal point, i.e. x = (U-U0)/fU and y = (V-V0)/fV, where [U0,V0] are the pixel coordinates of the image center and [fU, fV] are the two components of the focal length, in pixels.  If we denote undistorted (pinhole) coordinates as Xu = [xu; yu] and the distorted coordinates as Xd = [xd; yd], and we measure the radial distance of any point from the principal point as r, where r2 = xu^2+yu^2, then the distorted coordinates could be found as 
 
- ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/equation1.tiff)	(1)
+ ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/equation1.png)	(1)
 
 where 
 
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/equation2LensDistortion.tiff)	 	(2)
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/equation2LensDistortion.png)	 	(2)
 
 Equation (2) represents the tangential correction, usually a negligible correction.  Equation (1) adds this to the radial correction, the main part of lens distortion.
 
