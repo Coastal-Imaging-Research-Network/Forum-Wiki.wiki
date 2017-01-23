@@ -75,3 +75,10 @@ The final three lines compute functional forms of the distortion as a function o
 Implementation of distortion removal (for geometry purposes) or un-distortion (to determine where computed pixel location should lie in a sampled image) are carried out using routines DJIDistort.m and DJIUndistort.m, located in the UAV toolbox.  At this stage these names are overly specific to UAV work.  This is because we need to better clarify distortion strategies in the CIL and in CIRN.  
 
 There is sometimes confusion about whether to use distort or undistort.  For example, to create an undistorted rectification from an image, you end up using distort, not undistort.  The reason is simple.  The ideal rectification is designed as a set of world xyz points (usually a matrix of xy points with z set to 0 or tide level).  The image intensities in this designed array are found by interpolation into an oblique image by first finding the corresponding location of the xyz point in terms of distorted UV coordinates.  
+
+### Important Note Regarding Distortion and Lens Style
+Some people have asked about the use of auto-iris lenses in Argus and other quantitative work. It would seem to be a valuable property of the lens so that images can be collected earlier and later in the day. Early Argus stations did use such lenses, and images were often collected long after sunset. The initial idea was that we could use fixed lights (streetlamps, e.g.) as references to improve geometries and detect camera motion. 
+
+Unfortunately, as the iris opens and closes, different parts of the lens are included or excluded from the image path. This has the (now obvious) result that the lens distortion CHANGES as the iris changes. For this reason, only fixed iris lenses should be used for quantitative work where distortion is to be taken into account, and any distortion calibration for a lens should be done using the f-stop that will be used in the field.
+
+It is also important to note that through historical use, we have determined that the longer the focal length, the less the radial distortion. 
