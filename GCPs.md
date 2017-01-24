@@ -2,8 +2,8 @@ Ground Control Points, or GCPs, are points whose world coordinates are known by 
 
 They can be any identifiable feature, for example the intersection of white pavement markings or a manhole cover.  Or they can be targets that have been added to the scene for just this purpose, for example the checkerboard patterns in Figure 1.
 
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/checkerBoard.jpg)	
-_Figure 1.  
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/checkerBoardGCP.png) 	
+_Figure 1.  Example checkerboard GCP on the FRF pier.  The target is about 1 m square in order to be visible from high-flying UAVs.  The cement block keeps the target from blowing away in the wind and should not cover the target center._
 
 The world location of each GCP, [x,y,z], must be found by survey in local coordinates, at a target point that can easily be identifiable in the image.  For the checkerboard, that location would typically intersection of the border lines.  For a manhole cover it would likely be the geometric center. The corresponding image location of each GCP, [U,V], must also be determined, often by zooming in and clicking in the image.   It should be realized that pixel resolution is often around 10 cm, so both surveys and image location picking need to be to an accuracy that is commensurate with pixel accuracy or required accuracy of subsequent analysis methods.  Often it is desirable to identify GCP locations to better than an accuracy of one pixel.
 
