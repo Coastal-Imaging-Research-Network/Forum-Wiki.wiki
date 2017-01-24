@@ -3,7 +3,8 @@
 This coastal video monitoring station was installed by the U.S. Geological Survey (USGS) to collect observations that will improve our understanding of coastal change.
 
 * the camera station began operating continuously in January 2017
-* video/images are collected for 17-minutes at the beginning of every daylight hour and are processed on site to produce standard Argus image products:
+* video/images are collected for 17-minutes at the beginning of every daylight hour
+* standard Argus image products are produced:
     - snapshot
     - time-exposure image
     - time-variance image
