@@ -71,7 +71,7 @@ Once you are satisfied with all your changes, PUSH your branch to the online rep
     $ git push origin your_branch_name
  
 ### (7) NOW you think your changes are worthy to be merged to the development branch 
-- Go to the code tab of the GitHub repository (https://github.com/Coastal-Imaging-Research-Network/cBathy-Toolbox)
+- Go to the code tab of the GitHub repository (i.e., https://github.com/Coastal-Imaging-Research-Network/cBathy-Toolbox)
 - change the working branch to your_branch_name
 - click “New pull request”
 - change base branch to “development”
