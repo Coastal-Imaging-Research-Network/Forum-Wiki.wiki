@@ -8,7 +8,7 @@ The normal 2 and 3D vectors are each augmented by an additional coordinate, set 
 
 The projective matrix is composed of three factor matrices,
 
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/formOfP)	 	(2)
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/formOfP.png)	 	(2)
 
 K contains the intrinsic parameters of the camera, those that convert from angle away from the center of view into camera coordinates.  R is the rotation matrix describing the 3D viewing direction of the camera compared to the world coordinates system.  The final bracketed term is a 3 by 3 identity matrix, I, augmented by C, a 3 by 1 vector of the camera location in world coordinates.  Taking the multiplication (equation 1) in steps, first multiplying the bracketed term in (2) by the object world coordinates causes subtraction of the camera location from the object location, effectively putting the object in camera-centric coordinates.  Then multiplying by the rotation matrix rotates into directions relative to the camera look direction.  Finally, multiplying by K, the intrinsic matrix, converts into pixel units for the particular lens and sensing chip.  The steps that convert from world to image coordinates are well illustrated in Hartley and Zisserman [2003] on pages 153-157.
 
