@@ -38,7 +38,7 @@ Add files to git version control
 
 commit your changes locally (to be able to come back to that point at any time)
 
-    $ git commit -a -m ’Describe your changes’
+    $ git commit -a -m "Describe your changes"
 
 Once you are satisfied with all your changes, PUSH your branch to the online repository
 
@@ -64,7 +64,7 @@ Once you are satisfied with all your changes, PUSH your branch to the online rep
 
 ### (5) commit your changes locally (to be able to come back to that point at any time)
 
-    $ git commit -a -m ’Describe your changes’
+    $ git commit -a -m "Describe your changes"
 
 ### (6) Once you are satisfied with all your changes, PUSH your branch to the online repository
 
