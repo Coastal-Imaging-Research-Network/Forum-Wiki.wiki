@@ -2,19 +2,20 @@ The connection between the locations of objects in the world and their correspon
 
 By convention, objects in the world are described by the 3D coordinates, [x, y, z] (cross-shore, longshore, vertical), while their image locations are described by the 2D coordinates, [U, V] (both are right hand coordinate systems).  In a homogenous formulation, the two are related through a 3 by 4 projective transformation matrix, P, such that
 
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/images/PEquation.png)
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/PEquation.png)
+
 
 The normal 2 and 3D vectors are each augmented by an additional coordinate, set to the value of 1.  Thus, for any particular world location, if P is known, the image location is found by the multiplication in equation (1).  In homogeneous coordinates, the answer on the left is considered to be known to a multiplicative constant.  That means that the literal product of the multiplication in (1) will yield a non-unitary last component, but this is logically equivalent to what you would get by dividing by the last value, in which case the first two components are the image coordinates of the object.  Thus, computation of image coordinates requires first the multiplication, then the normalization to make the last element equal to 1.  There are many benefits to make up for the inconvenience of the second step.
 
 The projective matrix is composed of three factor matrices,
 
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/images/formOfP.png)
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/formOfP.png)
 
 K contains the intrinsic parameters of the camera, those that convert from angle away from the center of view into camera coordinates.  R is the rotation matrix describing the 3D viewing direction of the camera compared to the world coordinates system.  The final bracketed term is a 3 by 3 identity matrix, I, augmented by C, a 3 by 1 vector of the camera location in world coordinates.  Taking the multiplication (equation 1) in steps, first multiplying the bracketed term in (2) by the object world coordinates causes subtraction of the camera location from the object location, effectively putting the object in camera-centric coordinates.  Then multiplying by the rotation matrix rotates into directions relative to the camera look direction.  Finally, multiplying by K, the intrinsic matrix, converts into pixel units for the particular lens and sensing chip.  The steps that convert from world to image coordinates are well illustrated in Hartley and Zisserman [2003] on pages 153-157.
 
 The intrinsic parameter matrix, K, is a function of the camera lens and chip and is not a function of the specific installation, i.e. the camera location and viewing angles.  As a consequence, the parameters in K are found during a lens calibration prior to camera installation.  We use the excellent Caltech calibration package (http://www.vision.caltech.edu/bouguetj/calib_doc/).  Lens calibration is described here.
 
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/images/formOfK.png)
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/formOfK.png)
 
 Here fU and fV are the focal lengths in the U and V directions, expressed in pixels, U0 and V0 are the coordinates of the principal point (geometric image center), and s is the image skewness (cosine of the angle between the U and V axes) and is assumed to be 0.0.  K has 5 degrees of freedom (DOF) with values returned during the calibration process.  Because the number of degrees of freedom will be important to the following discussions, we will use numbers rather than words to enumerate them.  
 
