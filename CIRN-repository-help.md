@@ -47,7 +47,7 @@ Once you are satisfied with all your changes, PUSH your branch to the online rep
 
 # IF already cloned previously and made your own branch, DO THIS  
 
-## (1) Go to the location on your local machine where you want to put the repository
+## (1) Go to the location on your local machine where you previously put the repository
     $ cd your/development/folder
 
 ## (2) Checkout your most recent version
