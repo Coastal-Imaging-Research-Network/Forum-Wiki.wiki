@@ -35,4 +35,4 @@ Etc
 
 GitHub Help 
 >[GitHub Cheat Sheet](https://github.com/FRF-Remote-Sensing/Projects/wiki/Git-Cheat-Sheet#copy-repository-from-github-onto-my-computer-for-the-first-time)  
->[CIRN repository help]   
+>[CIRN repository help](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/git_help/how_to_clone_checkout_edit_push_git_repo.txt)   
