@@ -32,4 +32,5 @@ Data Processing
 >[GitHub Cheat Sheet](https://github.com/FRF-Remote-Sensing/Projects/wiki/Git-Cheat-Sheet#copy-repository-from-github-onto-my-computer-for-the-first-time)  
 
 [Background papers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Background-Papers)  
+[LinkedIn Group](https://www.linkedin.com/groups/12010767)
 CIRN Wiki  
