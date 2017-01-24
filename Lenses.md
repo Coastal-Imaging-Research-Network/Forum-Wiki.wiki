@@ -4,6 +4,10 @@ Here are links to some frequently used lenses:
 [Fujinon c-mount high definition](http://www.fujifilmusa.com/products/optical_devices/security/high-def/)  
 [Fujinon fixed focal length](http://www.fujifilmusa.com/products/optical_devices/security/fixed-focal/index.html)  
 
+# Lens Type -- C vs. CS
+When matching a lens to a camera, it is important to match the lens mounting system.
+There are two common lens mounts for machine or scientific vision systems. These are "C" and "CS". The main difference is that CS mounts are designed with the lens closer to the sensor. The mount diameter and thread are the same, so it is possible to put a CS mount lens on a C mount camera and vice versa. The danger comes in using a C mount lens with CS mount cameras. When focusing the lens, it is often possible that the lens elements will move back into and impact the sensor. To solve this problem, there are ring adapters that provide the necessary clearance, converting a CS mount camera into a C mount.
+ 
 # Vignetting
 Vignetting occurs when the lens size is smaller than the chip on the camera. See the example of vignetting below.  
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/webResVignetting.png)
