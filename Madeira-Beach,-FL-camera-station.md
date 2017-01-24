@@ -115,8 +115,6 @@ _Camera mounted on the roof of a hotel in Madeira Beach, FL._
 ![Example of Streams7 program automatically controlling the camera image collection.](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/madbeach_StreamsSetup.PNG)
 _Example of Streams7 program automatically controlling the camera image collection._
 
-![Example snapshot taken by camera at Madeira Beach, FL.](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/1480532400.Wed.Nov.30_19_00_00.GMT.2016.madbeach.c1.snap.jpg)
-_Example snapshot taken by the camera at Madeira Beach, FL._ 
 
 ### 5. Image Processing
 
