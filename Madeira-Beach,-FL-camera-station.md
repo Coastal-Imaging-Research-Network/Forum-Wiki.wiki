@@ -23,6 +23,7 @@ The video camera is mounted on the roof of a local 6-story hotel, and the comput
 * **Camera Mount:** ballast weighted, non-penetrating mount with vertical mast, connected to horizontal arm supporting the camera within a Pelco weather-proof housing
 
 ![Camera mounted on the roof of a hotel in Madeira Beach, FL.](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/madbeach_cameraMount.jpg)
+_Camera mounted on the roof of a hotel in Madeira Beach, FL._
 
 ***
 # Software
@@ -112,8 +113,10 @@ The video camera is mounted on the roof of a local 6-story hotel, and the comput
 * run Python script to automatically collect images every daylight hour (based on defined time frame)
 
 ![Example of Streams7 program automatically controlling the camera image collection.](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/madbeach_StreamsSetup.PNG)
+_Example of Streams7 program automatically controlling the camera image collection._
 
 ![Example snapshot taken by camera at Madeira Beach, FL.](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/1480532400.Wed.Nov.30_19_00_00.GMT.2016.madbeach.c1.snap.jpg)
+_Example snapshot taken by camera at Madeira Beach, FL._ 
 
 ### 5. Image Processing
 
