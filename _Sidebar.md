@@ -29,8 +29,10 @@ Data Processing
 >>[Directory Naming](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Directory Naming Conventions)   
 >>[Time Conventions](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Time Conventions)   
 
->[GitHub Cheat Sheet](https://github.com/FRF-Remote-Sensing/Projects/wiki/Git-Cheat-Sheet#copy-repository-from-github-onto-my-computer-for-the-first-time)  
+Etc
+>[Background papers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Background-Papers)  
+>[LinkedIn Group](https://www.linkedin.com/groups/12010767)  
 
-[Background papers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Background-Papers)  
-[LinkedIn Group](https://www.linkedin.com/groups/12010767)  
-CIRN Wiki  
+GitHub Help 
+>[GitHub Cheat Sheet](https://github.com/FRF-Remote-Sensing/Projects/wiki/Git-Cheat-Sheet#copy-repository-from-github-onto-my-computer-for-the-first-time)  
+>[CIRN repository help]   
