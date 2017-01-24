@@ -15,7 +15,7 @@ This coastal video monitoring station was installed by the U.S. Geological Surve
 ***
 # Hardware
 
-The video camera is mounted on the roof of a local 6-story hotel, and the computer is located in a temperature-controlled elevator-control room on the ground floor of the hotel. On the roof, there is an electrical outlet to power the camera and an ethernet port that connects to the elevator-control room, and in the elevator-control room there is a LAN connection.
+The video camera is mounted on the roof of a local 6-story hotel, and the computer is located in a temperature-controlled elevator-control room on the ground floor of the hotel. On the roof, there is an electrical outlet to power the camera and an ethernet port that connects to a port in the elevator-control room, and in the elevator-control room there is also a LAN connection.
 
 * **Video Camera:** [Prosilica GT 3400C GigE camera by Allied Vision Technologies](https://www.alliedvision.com/en/products/cameras/detail/Prosilica%20GT/3400.html)  
 * **Camera Lens:** Fujinon 12.5mm  
