@@ -27,7 +27,7 @@ The video camera is mounted on the roof of a local 6-story hotel, and the comput
 ***
 # Software
 
-### **Camera Control:**
+### **Computer and Camera Control:**
 * [Vimba SDK for Allied Vision cameras](https://www.alliedvision.com/en/products/software.html) 
 * [GoToMyPC](https://get.gotomypc.com/) (for remote desktop control)
 * [Tardis](http://www.mingham-smith.com/tardis.htm) (time synchronization program)
@@ -41,7 +41,7 @@ The video camera is mounted on the roof of a local 6-story hotel, and the comput
 * Matlab executable 
 * Windows Task Manager (for automation) 
 
-### **Data Transfer:** 
+### **Data Transfer and File Cleanup:** 
 * batch script 
 * R script
 * Windows Task Manager (for automation) 
@@ -67,7 +67,7 @@ The video camera is mounted on the roof of a local 6-story hotel, and the comput
     - enable Jumbo Packets on camera LAN connection 
 * set-up GoToMyPC for remote desktop control
 
-### 2. Video Camera Set-up
+### 2. Camera Set-up
 
 * install Vimba SDK for Allied Vision cameras 
 * install and configure JAI GigE camera driver
