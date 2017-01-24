@@ -1,12 +1,20 @@
 # Background
 
-This coastal video monitoring station was installed by the U.S. Geological Survey (USGS) to collect observations that will improve our understanding of coastal change. These observations will be used to evaluate and develop computer models for predicting coastal water levels driven by surge and waves, which are used by the USGS to identify the vulnerability of our coasts to flooding and erosion during storm events.
+This coastal video monitoring station was installed by the U.S. Geological Survey (USGS) to collect observations that will improve our understanding of coastal change.
 
-The camera station began operating continuously in January 2017. Videos are collected for 17-minutes at the beginning of every daylight hour and are processed on site to produce standard Argus products (snapshot, time-exposure, time-variance, brightest and darkest images, and runup timestacks). These image products are then sent to our server to be post-processed to create geo-rectified image products and to extract runup timeseries. After processing, the original videos are not saved due to data storage and transfer limits between the local camera computer and the server.
+* the camera station began operating continuously in January 2017
+* video/images are collected for 17-minutes at the beginning of every daylight hour and are processed on site to produce standard Argus image products:
+    - snapshot
+    - time-exposure image
+    - time-variance image
+    - brightest image
+    - darkest image
+    - runup timestacks
 
+***
 # Hardware
 
-The video camera is mounted on the roof of a local 6-story hotel, and the computer is located in a temperature-controlled elevator-control room on the ground floor of the hotel. On the roof, there is an electrical outlet to power the camera and an ethernet port that connects to the elevator room, and in the elevator-control room there is a LAN connection.
+The video camera is mounted on the roof of a local 6-story hotel, and the computer is located in a temperature-controlled elevator-control room on the ground floor of the hotel. On the roof, there is an electrical outlet to power the camera and an ethernet port that connects to the elevator-control room, and in the elevator-control room there is a LAN connection.
 
 * **Video Camera:** [Prosilica GT 3400C GigE camera by Allied Vision Technologies](https://www.alliedvision.com/en/products/cameras/detail/Prosilica%20GT/3400.html)  
 * **Camera Lens:** Fujinon 12.5mm  
@@ -15,6 +23,7 @@ The video camera is mounted on the roof of a local 6-story hotel, and the comput
 
 ![Camera mounted on the roof of a hotel in Madeira Beach, FL.](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/madbeach_cameraMount.jpg)
 
+***
 # Software
 
 ### **Camera Control:**
@@ -40,6 +49,7 @@ The video camera is mounted on the roof of a local 6-story hotel, and the comput
 * Matlab executable 
 * Windows Task Manager (for automation) 
 
+***
 # Workflow
 
 ### 1. Computer Set-up
@@ -100,6 +110,8 @@ The video camera is mounted on the roof of a local 6-story hotel, and the comput
         + Invert timestamp text (change color to standout)
 * run Python script to automatically collect images every daylight hour (based on defined time frame)
 
+![Example of Streams7 program automatically controlling the camera image collection.](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/madbeach_StreamsSetup.PNG)
+
 ![Example snapshot taken by camera at Madeira Beach, FL.](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/1480532400.Wed.Nov.30_19_00_00.GMT.2016.madbeach.c1.snap.jpg)
 
 ### 5. Image Processing
@@ -122,6 +134,7 @@ The video camera is mounted on the roof of a local 6-story hotel, and the comput
 * on local computer, use Windows Task Manager to run a batch file (once each evening) to:
     - run "cleanup" .txt files to delete data/files from local computer
     - delete corresponding Video Log files
+    - note: raw images are not stored forever because of data storage limits on the local computer and file transfer limits for pushing to the server
 
 ### 7. Image Post-Processing
 
