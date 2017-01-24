@@ -13,6 +13,8 @@ The video camera is mounted on the roof of a local 6-story hotel, and the comput
 * **Computer:** Cappuccino Echo77FW PC running Windows 7
 * **Camera Mount:** ballast weighted, non-penetrating mount with vertical mast, connected to horizontal arm supporting the camera within a Pelco weather-proof housing
 
+![Camera mounted on the roof of a hotel in Madeira Beach, FL.](Forum-Wiki/images/madbeach_cameraMount.jpg)
+
 # Software
 
 ### Camera Control: 
