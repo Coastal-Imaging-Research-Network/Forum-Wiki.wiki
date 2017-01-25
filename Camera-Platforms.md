@@ -1,6 +1,7 @@
-[[ ← Previous topic: Optical Systems | Optical-Systems ]] |  [[Next topic: Buildings → | Buildings ]]
-*[Buildings](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Buildings)
+[[ ← Previous topic: Optical Systems | Optical-Systems ]] |  [[Next topic: Buildings → | Buildings ]]  
 
-*Towers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Towers)   
+* [Buildings](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Buildings)
 
-*[UAVs](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/UAVs)   
+* [Towers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Towers)   
+
+* [UAVs](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/UAVs)   
