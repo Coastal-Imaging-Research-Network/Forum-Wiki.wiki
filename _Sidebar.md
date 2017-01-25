@@ -1,7 +1,7 @@
 [CIRN](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/CIRN)  
 [Existing Sites](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Sites)  
 [CIRN Research and workshops](CIRN-Research) 
-Designing a station
+Designing a station  
 [Optical Systems](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Imaging-Systems)  
 >[Cameras](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cameras)    
 >>[Camera spectral response](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Camera-Spectral-Response)  
