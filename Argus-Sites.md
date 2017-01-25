@@ -1,4 +1,4 @@
-[[ ← Previous topic: Existing sites | Argus-Sites ]] |  [[Next topic: Argus sites → | Argus-sites ]]
+[[ ← Previous topic: Existing sites | Exisitng-Sites ]] |  [[Next topic: CIRN Longterm sites → | CIRN-Long-term-sites ]]
 
 # North America
 1. Yaquina Head (link to site info)  
