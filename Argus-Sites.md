@@ -1,4 +1,4 @@
-[[ ← Previous topic: Existing sites | Exisitng-Sites ]] |  [[Next topic: CIRN Longterm sites → | CIRN-Long-term-sites ]]
+[[ ← Previous topic: Existing sites | Sites ]] |  [[Next topic: CIRN Longterm sites → | CIRN-Long-term-sites ]]
 
 # North America
 1. Yaquina Head (link to site info)  
