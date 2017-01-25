@@ -1,6 +1,6 @@
 ## Common Variable Names
 A number of variables are usually represented by certain symbols, by convention.  This is a partial list:
-* U, V       - horizontal and vertical image coordinate, V increasing downward
+* U, V       --- horizontal and vertical image coordinate, V increasing downward
 * x, y, z    - general world coordinate
 * U0, V0     - image coordinates of the principal point (center) of an image
 * xc, yc, zc - world coordinates of a camera
