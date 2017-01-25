@@ -1,3 +1,5 @@
+[[ ← Previous topic: Camera Resolution | Camera-Resolution ]] |  [[Next topic: Lenses → | Lenses ]]
+
 For many years, we've had only an approximate idea of the spectral sensitivities of the cameras we've been using. This data has come from the camera manual, when available, and has been limited to the sensor and IR filter. 
 
 For the polarization system (multi-camera polarization detector), we've made a considerable number of assumptions regarding the spectral content of the signals. We now have some interesting data.
