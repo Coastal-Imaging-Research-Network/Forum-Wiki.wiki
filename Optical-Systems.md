@@ -1,4 +1,5 @@
-[[Next topic: Camera Platforms → | Camera-Platforms ]]
+[[Next topic: Camera Platforms → | Camera-Platforms ]]  
+
 This section describes hardware, equipment, and methods for comprising an optical system
 * [Camera Platforms](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Camera-Platforms)
 * [Cameras](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cameras)  
