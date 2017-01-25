@@ -1,3 +1,5 @@
+[[ ← Previous topic: History | History ]]  
+
 An international group of 30 researchers convened at the U.S. Army Corps of Engineers Field Research Facility (FRF) 20 - 23 September 2016 for the 12th Argus Workshop. The meeting theme was “30 years of Argus at the FRF”. Afternoon discussion sessions at the workshop focused on developing a 5 – 10 year strategic plan for the Argus coastal imaging community. Workshop participants agreed that the successful long-term collection of optical coastal imaging data resulted from the automated quantitative tools developed in the Oregon State University (OSU) Coastal Imaging Lab (CIL) and discussed ways to address future challenges in collection of coastal imaging data. Themes for the future included sustainability, a move from a centralized to a decentralized network, and an overall increase in visibility of our coastal imaging community. This document summarizes the afternoon discussions at the workshop, which included the following themes:  
 1.	Increased growth, visibility, and knowledge of the community,   
 2.	Establishment of an International Coastline Observatory Network (ICON),   
