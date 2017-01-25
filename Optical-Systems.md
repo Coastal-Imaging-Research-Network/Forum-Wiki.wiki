@@ -1,4 +1,4 @@
-This section describes hardware, equipment, and methods for creating an imaging system
+This section describes hardware, equipment, and methods for comprising an optical system
 * [Cameras](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cameras)  
 * [Lenses](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Lenses)  
 * [Triggers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Triggers)  
