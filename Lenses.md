@@ -1,4 +1,4 @@
-[[ ← Previous topic: Camera Resolution | Camera-Resolution ]] |  [[Next topic: Field-of-view Calculations → | Field-of-view-Calculations ]]  
+[[ ← Previous topic: Camera Spectral Response | Camera-Spectral-Response ]] |  [[Next topic: Field-of-view Calculations → | Field-of-view-Calculations ]]  
 
 # Brands
 Lens choice depends on camera. Check with camera manufacturer for the best lenses for your cameras.  
