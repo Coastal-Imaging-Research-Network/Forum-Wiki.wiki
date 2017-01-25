@@ -3,11 +3,7 @@
 [CIRN Research and Workshops](CIRN-Research) 
 Designing a station  
 [Optical Systems](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Optical-Systems)  
->[Cameras](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cameras)    
->>[Camera spectral response](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Camera-Spectral-Response)  
->[Lenses](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Lenses)    
 >Cables and switches  
->[Viewing Platforms](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Platforms)   
 >Field of view calculations   
 >[General workflow](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/General workflow)   
 >[Cookbook](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cookbook)   
