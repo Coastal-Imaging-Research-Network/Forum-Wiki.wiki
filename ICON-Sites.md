@@ -1,4 +1,4 @@
-[[ ← Previous topic: Argus sites | Argus-Sites ]] |  [[Next topic: CIRN longterm sites → | CIRN-Longterm ]]
+[[ ← Previous topic: Argus sites | Argus-Sites ]] |  [[Next topic: CIRN longterm sites → | CIRN-Long-term-sites ]]
  
 Add sites here with links to data as ICON sites are developed. 
 
