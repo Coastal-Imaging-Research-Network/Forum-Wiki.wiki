@@ -1,11 +1,6 @@
 [CIRN](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/CIRN)  
 [Existing Sites](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Sites)  
->>[Argus sites](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Argus-Sites)  
->>[ICON sites](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/ICON-Sites)  
->>[CIRN long-term sites](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/CIRN-Long-term-sites)  
->>[CIRN short-term sites](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/CIRN-Short-term-sites)  
-
->CIRN Research  
+CIRN Research  
 >[Workshops](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Workshops)  
 >>[2016](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/2016-Argus-Workshop)
 
