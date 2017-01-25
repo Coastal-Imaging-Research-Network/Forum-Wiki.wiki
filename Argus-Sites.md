@@ -1,3 +1,5 @@
+[[ ← Previous topic: Existing sites | Argus-Sites ]] |  [[Next topic: Argus sites → | Argus-sites ]]
+
 # North America
 1. Yaquina Head (link to site info)  
 Location of site: Newport, Oregon  
