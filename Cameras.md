@@ -1,3 +1,5 @@
+[[ ← Previous topic: UAVs | UAVs ]] |  [[Next topic: Camera Resolution → | Camera Resolution]]  
+
 ### Brands
 * [Point Grey](https://www.ptgrey.com/): these come highly recommended by John Stanley. 
 * [Lumenera](https://www.lumenera.com/):  had good luck with these in NZ. 
