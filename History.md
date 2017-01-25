@@ -1,3 +1,5 @@
+[[ ← Previous topic: Mission | Mission ]] |  [[Next topic: Future → | Future ]]
+
 #Historical Development of the Argus System
 
 The move to optical remote sensing and the development of the Coastal Imaging Lab at Oregon State University was a response to some very practical problems of studying infragravity wave dynamics under stormy conditions on the Oregon Coast. With wave heights often exceeding 5 m and surf zone widths reaching 1 km, sampling with traditional in-situ sensors was viewed as impractical, if not life-threatening!
