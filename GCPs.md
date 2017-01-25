@@ -9,7 +9,7 @@ The world location of each GCP, [x,y,z], must be found by survey in local coordi
 
 Accurate image coordinates can often be found using a center of mass (COM) calculation.  If the target is visually identifiable within a local region by being either brighter or darker than the surroundings, the GCP pixels can be found by thresholding and the center of mass found (the mean of the U and V locations of all the thresholded pixels).    This method is usually accurate to a fraction of a single pixel, often called sub-pixel accuracy.  This is the method used in the UAV toolbox in the routine called findCOMRefObj.m (in the first 30 lines of code).
 
-** Virtual GCPs 
+## Virtual GCPs 
 
 Often none of the surveyed control points are visually distinct such that they can be automatically recognized.  However other objects might be in view that could be automatically identifiable but for which we have no survey coordinates.  This limitation can be solved by finding world locations that would be equivalent to that which would be surveyed, if you could have surveyed them, i.e. we can create a “virtual GCP” whose world position is equivalent to it’s true survey location.  
 
