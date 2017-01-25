@@ -18,6 +18,7 @@ Data Processing
 >>[File Naming](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/File Naming Conventions)   
 >>[Directory Naming](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Directory Naming Conventions)   
 >>[Time Conventions](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Time Conventions)   
+>>[Common Variable Names](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Common Variable Names)   
 
 Etc
 >[Background papers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Background-Papers)  
