@@ -27,6 +27,7 @@ The projective matrix is composed of three factor matrices,
 
 K contains the intrinsic parameters of the camera, those that convert from angle away from the center of view into camera coordinates.  R is the rotation matrix describing the 3D viewing direction of the camera compared to the world coordinates system.  The final bracketed term is a 3 by 3 identity matrix, I, augmented by C, a 3 by 1 vector of the camera location in world coordinates.  Taking the multiplication (equation 1) in steps, first multiplying the bracketed term in (2) by the object world coordinates causes subtraction of the camera location from the object location, effectively putting the object in camera-centric coordinates.  Then multiplying by the rotation matrix rotates into directions relative to the camera look direction.  Finally, multiplying by K, the intrinsic matrix, converts into pixel units for the particular lens and sensing chip.  The steps that convert from world to image coordinates are well illustrated in Hartley and Zisserman [2003] on pages 153-157.
 
+## Intrinsic Calibration
 The intrinsic parameter matrix, K, is a function of the camera lens and chip and is not a function of the specific installation, i.e. the camera location and viewing angles.  As a consequence, the parameters in K are found during a lens calibration prior to camera installation.  We use the excellent Caltech calibration package (http://www.vision.caltech.edu/bouguetj/calib_doc/).  Lens calibration is described here.
 
 The form of K is 
@@ -37,9 +38,14 @@ Here fU and fV are the focal lengths in the U and V directions, expressed in pix
 
 Note that the lens calibration process also computes estimates of lens distortion parameters, used to convert between image locations from the camera and those that would have been returned from a perfect camera with no lens distortion.  Some cameras such as those with fish eye lenses exhibit severe barrel distortion, for example a highly curved horizon that must be corrected for.  But even fairly accurate lenses requires calibration and distortion removal.  This process is always used but is not described further in the discussion below (see the Caltech toolbox).
 
+## Extrinsic Calibration 
+The remaining six parameter are functions of the installation so cannot be determined ahead of time.  They include the rotation matrix and the camera position.  
+
 The rotation matrix, R, represents the 3D rotation between world and camera coordinates.  There are 3 degrees of freedom, the azimuth (taken here as the compass-like rotation clockwise from the positive y-axis), the tilt (zero at nadir, rising to 90° at the horizon), and roll (rotation about the look direction, positive in the counter-clockwise direction as viewed from the camera).  The details can be found on page 612 in Wolf [1983].
 
-Finally, the camera location, C, has 3 degrees of freedom, its 3D world location.  
+The camera location, C, has 3 degrees of freedom, its 3D world location.  
+
+Further information on extrinsic calibration procedures are found in 
 
 Thus, there are 11 total unknowns of which 5 can be solved during calibration and 6 must be found after camera placement (the 3 coordinates of the camera location and the 3 rotation angles).  In general, these values are found using Ground Control Points (GCPs), points whose world coordinates are known by survey and whose image coordinates can be accurately digitized from an image.  Combining equations (1) and (2) and applying these to a set of such points, the only unknowns will be the 6 camera parameters so these can be found by a standard nonlinear solver (comparing measured and predicted image coordinates for a guess at the 6 unknowns then searching for their optimum values that minimize the squares of their differences).  
 
