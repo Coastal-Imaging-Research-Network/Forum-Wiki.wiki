@@ -1,9 +1,10 @@
 [[ ← Previous topic: Argus sites | Argus-Sites ]] |  [[Next topic: CIRN short term sites → | CIRN-Short-term-sites ]]
 
 #Europe
-1. Senigallica Speculator (SGS)  
+1. [Senigallica Speculator (SGS)] (SGS)  
 Senigallia, Italy  
 Owner: Universita Politechnica delle Marche/U.S. Naval Research Laboratory  
+Description: The SGS is long-term video monitoring station for studying coastal, estuarine, and riverine processes at the Misa River mouth on the Adriatic. Cameras are mounted on a harbor security camera pole at 25 m above sea level. Full frame video data are collected at 2 Hz for 10 minutes every hour during daylight hours.
 
 
 #New Zealand
