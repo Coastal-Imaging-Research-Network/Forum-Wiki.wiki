@@ -45,7 +45,7 @@ The rotation matrix, R, represents the 3D rotation between world and camera coor
 
 The camera location, C, has 3 degrees of freedom, its 3D world location.  
 
-Further information on extrinsic calibration procedures are found in 
+Further information on extrinsic calibration procedures are found in [Extrinsic Calibration](Extrinsic-Calibration)
 
 Thus, there are 11 total unknowns of which 5 can be solved during calibration and 6 must be found after camera placement (the 3 coordinates of the camera location and the 3 rotation angles).  In general, these values are found using Ground Control Points (GCPs), points whose world coordinates are known by survey and whose image coordinates can be accurately digitized from an image.  Combining equations (1) and (2) and applying these to a set of such points, the only unknowns will be the 6 camera parameters so these can be found by a standard nonlinear solver (comparing measured and predicted image coordinates for a guess at the 6 unknowns then searching for their optimum values that minimize the squares of their differences).  
 
