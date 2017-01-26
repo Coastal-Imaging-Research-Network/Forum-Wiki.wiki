@@ -33,7 +33,7 @@ The process of populating the K matrix is known as intrinsic calibration and can
 ## Extrinsic Calibration 
 The remaining six parameter are functions of the installation so cannot be determined ahead of time.  They include the rotation matrix and the camera position.  
 
-The rotation matrix, R, represents the 3D rotation between world and camera coordinates.  There are 3 degrees of freedom, the azimuth (taken here as the compass-like rotation clockwise from the positive y-axis), the tilt (zero at nadir, rising to 90° at the horizon), and roll (rotation about the look direction, positive in the counter-clockwise direction as viewed from the camera).  The details can be found on page 612 in Wolf [1983].
+The rotation matrix, R, represents the 3D rotation between world and camera coordinates.  There are 3 degrees of freedom, the azimuth (taken here as the compass-like rotation clockwise from the positive y-axis), the tilt (zero at nadir, rising to 90° at the horizon), and roll (rotation about the look direction, positive in the counter-clockwise direction as viewed from the camera).  The details can be found on page 612 in Wolf [1983].  Routines angles2R.m and R2Angles.m can be used to build or decompose R.
 
 The camera location, C, is a 3 by 1 vector so has 3 degrees of freedom, its 3D world location.  
 
