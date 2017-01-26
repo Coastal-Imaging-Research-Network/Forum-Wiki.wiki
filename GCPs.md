@@ -1,4 +1,4 @@
-Ground Control Points, or GCPs, are points whose world coordinates are known by survey and whose image coordinates can be accurately digitized from an image.  
+Ground Control Points, or GCPs, are points whose world coordinates are known by survey and whose image coordinates can be accurately digitized from an image.  These are required for extrinsic calibration of an installed camera.
 
 They can be any identifiable feature, for example the intersection of white pavement markings or a manhole cover.  Or they can be targets that have been added to the scene for just this purpose, for example the checkerboard patterns in Figure 1.
 
