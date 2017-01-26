@@ -23,7 +23,7 @@ Data Processing
 
 Etc
 >[Background papers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Background-Papers)  
->[Hardware Corner](httpd://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Harware Corner)   
+>[Hardware Corner](httpd://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Harware-Corner)   
 >[LinkedIn Group](https://www.linkedin.com/groups/12010767)  
 
 GitHub Help 
