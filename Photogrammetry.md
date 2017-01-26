@@ -27,6 +27,8 @@ The projective matrix is composed of three factor matrices,
 
 K contains the intrinsic parameters of the camera, those that convert from angle away from the center of view into camera coordinates.  R is the rotation matrix describing the 3D viewing direction of the camera compared to the world coordinates system.  The final bracketed term is a 3 by 3 identity matrix, I, augmented by C, a 3 by 1 vector of the camera location in world coordinates.  Taking the multiplication (equation 1) in steps, first multiplying the bracketed term in (2) by the object world coordinates causes subtraction of the camera location from the object location, effectively putting the object in camera-centric coordinates.  Then multiplying by the rotation matrix rotates into directions relative to the camera look direction.  Finally, multiplying by K, the intrinsic matrix, converts into pixel units for the particular lens and sensing chip.  The steps that convert from world to image coordinates are well illustrated in Hartley and Zisserman [2003] on pages 153-157.
 
+The process of populating the K matrix is known as intrinsic calibration and can be completed in the lab (is independent of the installation).  The intrinsic calibration process is described [here](Intrinsic-Calibration)
+
 ## Intrinsic Calibration
 The intrinsic parameter matrix, K, is a function of the camera lens and chip and is not a function of the specific installation, i.e. the camera location and viewing angles.  As a consequence, the parameters in K are found during a lens calibration prior to camera installation.  We use the excellent Caltech calibration package (http://www.vision.caltech.edu/bouguetj/calib_doc/).  Lens calibration is described here.
 
