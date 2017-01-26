@@ -28,13 +28,13 @@ The projective matrix is composed of three factor matrices,
 K contains the intrinsic parameters of the camera, those that convert from angle away from the center of view into camera coordinates.  R is the rotation matrix describing the 3D viewing direction of the camera compared to the world coordinates system.  The final bracketed term is a 3 by 3 identity matrix, I, augmented by C, a 3 by 1 vector of the camera location in world coordinates.  Taking the multiplication (equation 1) in steps, first multiplying the bracketed term in (2) by the object world coordinates causes subtraction of the camera location from the object location, effectively putting the object in camera-centric coordinates.  Then multiplying by the rotation matrix rotates into directions relative to the camera look direction.  Finally, multiplying by K, the intrinsic matrix, converts into pixel units for the particular lens and sensing chip.  The steps that convert from world to image coordinates are well illustrated in Hartley and Zisserman [2003] on pages 153-157.
 
 ## Intrinsic Calibration 
-The process of populating the K matrix is known as intrinsic calibration and can be completed in the lab (is independent of the installation).  Once calibrated, the resulting data should be stored in a database or a matlab function.  For UAV work, these are currently implemented as Lens Calibration Profiles (LCPs) in files that look like makeLCPP3 (for a DJI Phantom 3).  The intrinsic calibration process is described [here](Intrinsic-Calibration)
+The process of populating the K matrix is known as intrinsic calibration and can be completed in the lab (is independent of the installation).  Once calibrated, the resulting data should be stored in a database or a matlab function.  For UAV work, these are currently implemented as Lens Calibration Profiles (LCPs) in files that look like makeLCPP3.m (for a DJI Phantom 3).  The intrinsic calibration process is described [here](Intrinsic-Calibration)
 
 ## Extrinsic Calibration 
 The remaining six parameter are functions of the installation so cannot be determined ahead of time.  They include the rotation matrix and the camera position.  
 
 The rotation matrix, R, represents the 3D rotation between world and camera coordinates.  There are 3 degrees of freedom, the azimuth (taken here as the compass-like rotation clockwise from the positive y-axis), the tilt (zero at nadir, rising to 90° at the horizon), and roll (rotation about the look direction, positive in the counter-clockwise direction as viewed from the camera).  The details can be found on page 612 in Wolf [1983].
 
-The camera location, C, has 3 degrees of freedom, its 3D world location.  
+The camera location, C, is a 3 by 1 vector so has 3 degrees of freedom, its 3D world location.  
 
 Further information on extrinsic calibration procedures used to solve for these matrices are found in [Extrinsic Calibration](Extrinsic-Calibration)
