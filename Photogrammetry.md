@@ -17,7 +17,7 @@ Conversion between m and P is done by routines m2P and P2m.
 ## Converting Between World and Image Coordinates. 
 Conversion from world to image coordinates is straightforward through equation (1), but remembering that you must divide by the last element of the resulting vector to make it equal to 1.  Converting from image to world coordinates is under-determined (two unknowns but three unknowns), so requires additional information.  Often we just specify one coordinate, for example when we make a rectification (horizontal map) from an oblique image, we map onto the z=0 or a z=zTide surface. 
 
-The routines findUV and findXYZ carry out these calculations.  Note that both use the m format of the image geometry.  Both routines are included in the Support-Routines repository.
+The routines findUV and findXYZ carry out these calculations.  Note that both use the m format of the image geometry.  Both routines are included in the Support-Routines repository.  There are special versions of these routines in the UAV repository that are based on equation (1) and build up P from its component parts, as described below.
 
 ##The Composition of the Projective Matrix.
 
