@@ -44,8 +44,7 @@ Equation (2) represents the tangential correction, usually a negligible correcti
 
 The five coefficients in the kc vector are listed as returned by the Caltech toolbox.  Note that the three radial coefficients are the first, second and fifth components of the distortion vector.  Often the tangential and the sixth order radial term (kc(5)) are neglected.  
 
-Once the Caltech toolbox has been downloaded it is run in matlab by typing calib_gui.  The steps generally follow the flow in the calibration toolbox window and are well described in the toolbox documentation.  We have loaded a demo set of 30 images here
-(https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/lensDistortionTestImages)
+Once the Caltech toolbox has been downloaded it is run in matlab by typing calib_gui.  The steps generally follow the flow in the calibration toolbox window and are well described in the toolbox documentation.  We have loaded a demo set of 30 images [here](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/lensDistortionTestImages)
 that you can use for testing the method.  These are for the 4000 x 2250 (9 MPixels) snapshot mode for a Phantom 3 Professional quadcopter.  The target checkerboard has 6 cm squares (from the toolbox, printed locally and mounted on stiff cardboard).  The center squares have a pattern of three circles that allow you to identify target orientation in snapshots.  For comparison, I found the following answers:
 
 Fc = [2309.1, 2306.8];		% U and V focal length, in pixels
