@@ -47,13 +47,11 @@ The five coefficients in the kc vector are listed as returned by the Caltech too
 Once the Caltech toolbox has been downloaded it is run in matlab by typing calib_gui.  The steps generally follow the flow in the calibration toolbox window and are well described in the toolbox documentation.  We have loaded a demo set of 30 images [here](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/lensDistortionTestImages)
 that you can use for testing the method.  These are for the 4000 x 2250 (9 MPixels) snapshot mode for a Phantom 3 Professional quadcopter.  The target checkerboard has 6 cm squares (from the toolbox, printed locally and mounted on stiff cardboard).  The center squares have a pattern of three circles that allow you to identify target orientation in snapshots.  For comparison, I found the following answers:
 
-Fc = [2309.1, 2306.8];		% U and V focal length, in pixels
-
-Cc = [2006.0, 1156.7];		% principal point, in pixels
-
-Alpha_c = 0;				% skewness of axes – set to 0 by inputs
-
-Kc = [-0.0204, 0.0124, 0.0075, 0.0012, 0] % last element forced to zero
+ Focal Length:     fc = [2311.82148 2305.68126] +/- [49.70365 9.44251]  
+ Principal point:  cc = [2009.26876 1148.64025] +/- [7.00181 96.34934]  
+ Skew:             alpha_c = [0.00000] +/- [0.00000]   => angle of pixel axes = 90.00000 +/- 0.00000 degrees  
+ Distortion:       kc = [-0.01979 0.00799 0.00745 0.00177 0.00000] +/- [0.00497 0.01067 0.00122 0.00110 0.00000]  
+ Pixel error:      err = [0.74591 2.02399]  
 
 ## Implementation: ##
 In the CIL, lens distortion data are stored in a database and are easily called.  For our initial CIRN toolboxes, we have manually entered the information into an expected structure called a Lens Calibration Profile (name taken from structure from motion work).  An example, makeLCPP3 is included in the UAV toolbox and corresponds to an example DJI Phantom Professional 3 (P3P) quadcopter (the same images as are included in this lens distortion tutorial).  The P3P allows image collection in five different modes, each with a different image size, hence covering different areas of the imaging chip.  Thus, an LCP file is needed for any imaging type that you plan to analyze (i.e. you need to run the Caltech analysis for each imaging type and keep track of the different results).  The routine makeLCPP3 allows for two different imaging modes that I have used and makes the decision of which is used based on the size of the input image, NU (number of columns) and NV (number of rows).
