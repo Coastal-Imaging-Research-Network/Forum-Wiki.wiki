@@ -13,5 +13,5 @@ Find information about Argus and CIRN stations and projects below
 
 
 
-[[ ← Previous topic: CIRN | CIRN ]]
-[Back to the CIRN Website](https://coastal-imaging-research-network.github.io)
+
+[← Back to the CIRN Website](https://coastal-imaging-research-network.github.io)
