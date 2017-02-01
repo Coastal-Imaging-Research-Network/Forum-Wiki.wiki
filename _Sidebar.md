@@ -1,5 +1,4 @@
 [CIRN Wiki Home](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/CIRN-Wiki-Home)  
-[CIRN](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/CIRN)  
 [CIRN Web Site](https://coastal-imaging-research-network.github.io)  
 [Existing Coastal Monitoring Stations](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Sites)  
 [CIRN Research and Workshops](CIRN-Research) 
