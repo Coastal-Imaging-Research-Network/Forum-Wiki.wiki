@@ -18,7 +18,8 @@ CIRN
 >[Cookbook](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cookbook)   
 
 Data Processing  
->[Solving Image Geometries](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Image Geometries)   
+<!-->[Solving Image Geometries](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Image Geometries)--> 
+Solving Image Geometries    
 >>[Photogrammetry](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Photogrammetry)  
 >>[Intrinsic Calibration](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Intrinsic Calib)  
 >>[GCPs](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/GCPs)  
