@@ -1,6 +1,6 @@
 [CIRN](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/CIRN)  
 [CIRN Web Site](https://coastal-imaging-research-network.github.io)  
-[Existing Coast Monitoring Stations](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Sites)  
+[Existing Coastal Monitoring Stations](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Sites)  
 [CIRN Research and Workshops](CIRN-Research) 
 [Designing a Station ](Station Design)  
 >[Sampling Goals](Sampling Goals)  
