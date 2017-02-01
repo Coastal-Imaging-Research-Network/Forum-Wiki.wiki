@@ -4,7 +4,8 @@ CIRN
 >[CIRN Research and Workshops](CIRN Research)  
 >[Existing Monitoring Stations](Sites)    
 
-[Designing a Station ]    <!--(Station Design)-->  
+<!--[Designing a Station ](Station Design)-->  
+Designing a Station   
 >[Sampling Goals](Sampling Goals)  
 >[Resolution And Span](Resolution and Span)  
 >[Mounting Platforms](Mounting Platforms)  
