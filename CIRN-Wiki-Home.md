@@ -4,4 +4,12 @@ The Coastal Imaging Research Network (CIRN) Wiki is intended to serve as a refer
 
 The CIRN GitHub is organized into repositories (top level).  Much of the discussion will take place on wiki pages (click wiki icon) within each repository.  General discussion and reference material is contained in this Wiki forum and is organized according to the contents shown on the right.  
 
+[[Next topic: About CIRN → | About CIRN ]]  
+
+Find information about Argus and CIRN stations and projects
+
+* [About CIRN](About-CIRN)
+* [Mission](Mission)
+* [History](History)
+* [Future](Future)
 
