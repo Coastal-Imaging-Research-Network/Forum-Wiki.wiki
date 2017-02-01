@@ -1,7 +1,7 @@
 CIRN
->[Wiki Home](CIRN-Wiki-Home)  
+>[Wiki Home](CIRN Wiki Home)  
 >[Website](https://coastal-imaging-research-network.github.io)  
->[CIRN Research and Workshops](CIRN-Research) 
+>[CIRN Research and Workshops](CIRN Research) 
 >[Existing Coastal Monitoring Stations](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Sites)  
 
 [Designing a Station ](Station Design)  
