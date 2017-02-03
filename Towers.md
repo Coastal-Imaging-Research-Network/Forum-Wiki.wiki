@@ -1,4 +1,4 @@
-[[ ← Previous topic: Buildings | Buildings ]] |  [[Next topic: UAVs → | UAVs ]]  
+Sometimes permanent locations with adequate height and support logistics are unavailable or the need is temporary.  In these cases a temporary tower may be sufficient.
 
 Here are some examples of temporary towers used to mount camera systems.  
 Towers can be purchased from [this vendor](http://www.tashtowers.com/tower-trailers.php )
