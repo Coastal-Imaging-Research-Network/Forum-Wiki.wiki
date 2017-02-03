@@ -1,5 +1,3 @@
-Holman, R. A. and J. Stanley (2007). "The history and technical capabilities of Argus." Coastal Engineering 54: 477-491.
-
 ##Camera Mounting Location
 From the discussion of pixel resolution we see that the range resolution improves with camera height.  Thus the range over which a camera can effectively sample is directly dependent on the camera height (you need to avoid looking close to the horizon since pixels become very long and thin).  Selection of a high vantage point is very important although options can sometime be limited.  We have mounted cameras in lighthouses, on rooftops, in a church steeple and on permanent towers.  
 
