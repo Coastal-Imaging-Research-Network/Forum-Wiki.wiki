@@ -5,7 +5,7 @@ The imaging geometry for cameras is usually modeled by light rays passing throug
 
 In the cross-range direction the resolution is given by the small angle subtended by a pixel times the range, R.  For a lens with NU pixels in the horizontal direction and a focal length of f, measured in pixels (see lens calibration discussion), one pixel subtends and angle of NU/(2f) radians, so the cross-range resolution will be  
 
-   Delta-cr = R*NU/(2f)             (1)
+    Delta-cr = R*NU/(2f)             (1)
 
 The vertical size of a pixel is roughly the same as the horizontal.  However, when viewing a horizontal surface at an angle this distance will stretch out toward the horizon like long shadows near sunset.  The stretch depends on the angle, represented by the horizontal range (roughly the same as the slant range, R) divided by the camera height, zc, given a range resolution of 
 
@@ -14,6 +14,7 @@ The vertical size of a pixel is roughly the same as the horizontal.  However, wh
 For real applications we need to project these values onto cross-shore and longshore components of the local coordinate system.  This is done by multiplying by the cosine and sine of the camera azimuth angle, relative to the x-axis (usually positive offshore).  Note that the limiting resolution will be due to the worse of the projected range or cross-range component.  For example for high tilt angles (close to the horizon), pixel footprints become very long and skinny (like your sunset shadow) so the range resolution dominates both the longshore and cross-shore components for most viewing directions.
 Figure 1 shows an example pixel resolution map.
 
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/exampleResMap.png) 	
 
 _Fig. 1. Cross-shore (upper) and along-shore (lower) pixel resolution maps for the “Jan van Speyk” Argus Station at Egmond, The Netherlands (from Aarninkhof, 2003). The changing resolutions of each of the five cameras at this site are apparent and result from the different lenses._  
 
