@@ -12,7 +12,7 @@ A crystal-controlled microprocessor can have all of these. For example, an Ardui
 
 The code to create a simple, fixed 2fps pulse generator is very simple. The 1/2 second interval is provided by the two instances of the constant "500000" -- 500,000 microseconds. It is left to the reader as an exercise to determine how you would create a four fps trigger source.
 
-
+```arduino
     unsigned long now;
 
     void setup() {
@@ -49,6 +49,7 @@ The code to create a simple, fixed 2fps pulse generator is very simple. The 1/2 
       digitalWrite( 6, LOW );
     
     }
+```
 
 The "setup" function configures the I/O pins to be output for D4, D5, and D6 and sets all three to "high". The "loop" function repeatedly sets the same pins high, waits for 500,000 microseconds, turns the output pins low. It immediately returns to the top of the loop and sets the outputs back to high. This creates a short (20ms or so) low pulse on the output pins. Pin 13 is the red LED on the Nano, which is pulsed "on" when the low trigger pulse is output. 
 
