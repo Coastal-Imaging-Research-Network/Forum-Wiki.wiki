@@ -10,6 +10,6 @@ A variety of camera mounts are available, but ideally you want to mount securely
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/DuckMidTower.jpeg) 	
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/PalmBeachLighthouse.jpeg) 	
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/WaimeaChurchSteeple.jpeg) 	
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/resmapExample.png) 	
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/exampleCamLayout.png) 	
 
-_Fig. 1. Cross-shore (upper) and along-shore (lower) pixel resolution maps for the “Jan van Speyk” Argus Station at Egmond, The Netherlands (from Aarninkhof, 2003). The changing resolutions of each of the five cameras at this site are apparent and result from the different lenses._  
+_Fig. 2. Example camera mounts for (in order from the top): Barcelona, Camp Pendleton, Duck mid-tower, Palm Beach lighthouse, Australia, Waimea Beach Hawaii church steeple, and a hotel roof in Noordwijk, The Netherlands._  
