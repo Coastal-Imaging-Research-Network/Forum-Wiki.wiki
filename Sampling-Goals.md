@@ -1,3 +1,5 @@
+[[ ← Previous topic: Station Design | Station Design ]] |  [[Next topic: Pixel Resolution → | Pixel Resolution ]]  
+
 ##Sampling Goals  
 As with satellites, Argus Stations are often installed with a number of potential purposes in mind.  Thus we are more often interested in what can and cannot be accomplished with any choice of cameras rather than in selecting cameras for a single specific application.  That said, the heart of design is in understanding the sampling characteristics of any installation, particularly the spatial pattern of pixel resolution (the size of the ground footprint of each pixel).  Since pixel resolution worsens with distance from the camera, this effectively means that any particular technique can only reasonably be applied within xxx meters of the camera where our goal is to understand what xxx is.  
 
