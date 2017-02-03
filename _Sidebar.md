@@ -37,4 +37,5 @@ Etc
 
 GitHub Help 
 >[GitHub Cheat Sheet](https://github.com/FRF-Remote-Sensing/Projects/wiki/Git-Cheat-Sheet#copy-repository-from-github-onto-my-computer-for-the-first-time)  
->[CIRN repository help](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/CIRN-repository-help)   
+[CIRN repository help](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/CIRN-repo-fork)
+<!-->[CIRN repository help](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/CIRN-repository-help)-->   
