@@ -12,4 +12,4 @@ A variety of camera mounts are available, but ideally you want to mount securely
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/WaimeaChurchSteeple.jpeg) 	
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/exampleCamLayout.png) 	
 
-_Fig. 2. Example camera mounts for (in order from the top): Barcelona, Camp Pendleton, Duck mid-tower, Palm Beach lighthouse, Australia, Waimea Beach Hawaii church steeple, and a hotel roof in Noordwijk, The Netherlands._  
+_Fig. 2. Example camera mounts for (in order from the top): Barcelona, Spain; Camp Pendleton, California; Duck mid-tower; Palm Beach lighthouse, Australia; Waimea Beach Hawaii church steeple; and a hotel roof in Noordwijk, The Netherlands._  
