@@ -6,9 +6,9 @@ CIRN
 
 [Designing a Station ](Station Design)  
 >[Sampling Goals](Sampling Goals)  
->[Resolution And Span](Resolution and Span)  
->[Mounting Platforms](Mounting Platforms)  
 >[Pixel Resolution](Pixel Resolution)  
+>[Fixed Mounting Platforms](Mounting Platforms)  
+>[Resolution And Span](Resolution and Span)  
 >[Installation Design](Installation Design)  
  
 [Optical Systems](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Optical-Systems)  
