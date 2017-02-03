@@ -8,6 +8,7 @@ CIRN
 >[Sampling Goals](Sampling Goals)  
 >[Pixel Resolution](Pixel Resolution)  
 >[Fixed Mounting Platforms](Mounting Platforms)  
+>[Temp Platforms](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Optical-Systems)  
 >[Resolution And Span](Resolution and Span)  
 >[Installation Design](Installation Design)  
  
