@@ -5,3 +5,11 @@ From the discussion of pixel resolution we see that the range resolution improve
 
 A variety of camera mounts are available, but ideally you want to mount securely to something that is very solid to avoid camera movement.  Since pixel resolution is often as small as 0.02 degrees, rigidity is needed.  Even thermal effects can alter viewing angles measurably.  The following figures show a variety of physical mounting locations and styles.
 
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/Barcelona.jpeg) 	
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/CampPendleton.jpeg) 	
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/DuckMidTower.jpeg) 	
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/PalmBeachLighthouse.jpeg) 	
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/WaimeaChurchSteeple.jpeg) 	
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/resmapExample.png) 	
+
+_Fig. 1. Cross-shore (upper) and along-shore (lower) pixel resolution maps for the “Jan van Speyk” Argus Station at Egmond, The Netherlands (from Aarninkhof, 2003). The changing resolutions of each of the five cameras at this site are apparent and result from the different lenses._  
