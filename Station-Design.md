@@ -1,2 +1,2 @@
-#Preamble
-Lots of text to be filled in here on the thought processes to go from a sampling need to the specific choices of cameras, camera location, lenses and multi-camera layout.
+#Designing a Camera-based Station
+This section lays out the thought process in designing an Argus station starting with defining the sampling need through the process of the selection of camera location, specific cameras and lenses. 
