@@ -14,7 +14,7 @@ The vertical size of a pixel is roughly the same as the horizontal.  However, wh
 For real applications we need to project these values onto cross-shore and longshore components of the local coordinate system.  This is done by multiplying by the cosine and sine of the camera azimuth angle, relative to the x-axis (usually positive offshore).  Note that the limiting resolution will be due to the worse of the projected range or cross-range component.  For example for high tilt angles (close to the horizon), pixel footprints become very long and skinny (like your sunset shadow) so the range resolution dominates both the longshore and cross-shore components for most viewing directions.
 Figure 1 shows an example pixel resolution map.
 
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/exampleResMap.png) 	
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/resmapExample.png) 	
 
 _Fig. 1. Cross-shore (upper) and along-shore (lower) pixel resolution maps for the “Jan van Speyk” Argus Station at Egmond, The Netherlands (from Aarninkhof, 2003). The changing resolutions of each of the five cameras at this site are apparent and result from the different lenses._  
 
