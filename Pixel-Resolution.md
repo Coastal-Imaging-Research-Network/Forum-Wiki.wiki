@@ -1,3 +1,5 @@
+[[ ← Previous topic: Sampling Goals | Sampling Goals ]] |  [[Next topic: Mounting Platforms → | Mounting Platforms ]]  
+
 ##Pixel Resolution  
  The discussion herein is extracted from the more complete summary of Argus written by Holman and Stanley (Holman and Stanley 2007)
 
