@@ -15,3 +15,5 @@ Stations require power, communications to the internet and a place to leave a sm
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/exampleCamLayout.png) 	
 
 _Fig. 2. Example camera mounts for (in order from the top): Barcelona, Spain; Camp Pendleton, California; Duck mid-tower; Palm Beach lighthouse, Australia; Waimea Beach Hawaii church steeple; and a hotel roof in Noordwijk, The Netherlands._  
+
+[[ ← Previous topic: Pixel Resolution | Pixel Resolution ]] |  [[Next topic: Towers → | Towers ]]  
