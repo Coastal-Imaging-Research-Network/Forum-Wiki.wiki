@@ -24,3 +24,4 @@ Resolution maps can be created using the routine resMap2.m in the Support-Routin
 
 Holman, R. A. and J. Stanley (2007). "The history and technical capabilities of Argus." Coastal Engineering 54: 477-491.
 
+[[ ← Previous topic: Sampling Goals | Sampling Goals ]] |  [[Next topic: Mounting Platforms → | Mounting Platforms ]]  
