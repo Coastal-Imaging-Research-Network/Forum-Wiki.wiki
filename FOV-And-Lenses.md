@@ -13,3 +13,4 @@ Often, only the focal length given by the manufacturer is known and it is not me
 
 Lenses are also rated for different image resolution.  For example, if you wish to use a 5 Megapixel camera you should use a lens that is rated to at least 5 Mpixels.  Otherwise you be wasting the sensor resolution.
 
+[[ ← Previous topic: Towers | Towers ]] |  [[Next topic: Installation Design → | Installation Design ]]  
