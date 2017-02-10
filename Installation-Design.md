@@ -1,4 +1,4 @@
-[[ ← Previous topic: FOV and Lenses | FOV and Lenses ]] |  [[Next topic: Example Design → | Example Design ]]  
+[[ ← Previous topic: FOV and Lenses | FOV and Lenses ]]   
 
 ##Installation Design
 The primary goal of an installation design is to select appropriate cameras and lenses to yield adequate pixel resolution over a design world space.  Usually the target sampling space has cross-shore and longshore extents and there may be a worst-case required pixel resolution.  Since camera resolution degrades with range, designing for a minimum resolution at the furthest range implies that near ranges will be highly over-sampled.  Pixel tools are based on the assumption that most analyses do not require retention of all of the sampled pixels, so only data from the required pixels are retained.  Pixels tools are described [elsewhere].
@@ -38,6 +38,8 @@ The analysis proceeds from left to right.  So the first camera is aligned such t
 
 The routine outputs a list of the azimuths, tilts and fields of view of your design as well as a sum of azimuths (without compensating for overlap).  It also provides a plot (Figure 1) of the resolutions expressed in cross-shore as well as alongshore components.  On this figure, the left and right edges of each camera’s view are indicated using matching colors (for left and right edges of each camera).  The overlap can be seen.  Not that edges that lie along the beach may plot in the negative sense, i.e. a left edge of camera 1 may aim slightly landward so get mapped in the negative direction.  
 
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/resMapDemoExampleFig.png) 	
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/resMapDemoExampleFig.png)  	
 
 _Figure 1.  Resolution maps for a hypothetical site showing the cross-shore (left) and alongshore (right) resolution maps.  Matched color dashed line pairs correspond to the left and right edges of view for each camera. _
+
+[[ ← Previous topic: FOV and Lenses | FOV and Lenses ]]   
