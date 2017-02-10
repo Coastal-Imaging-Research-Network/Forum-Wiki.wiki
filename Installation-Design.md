@@ -40,6 +40,6 @@ The routine outputs a list of the azimuths, tilts and fields of view of your des
 
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/resMapDemoExampleFig.png)  	
 
-_Figure 1.  Resolution maps for a hypothetical site showing the cross-shore (left) and alongshore (right) resolution maps.  Matched color dashed line pairs correspond to the left and right edges of view for each camera. _
+_Figure 1.  Resolution maps for a hypothetical site showing the cross-shore (left) and alongshore (right) resolution maps.  Matched color dashed line pairs correspond to the left and right edges of view for each camera._
 
 [[ ← Previous topic: FOV and Lenses | FOV and Lenses ]]   
