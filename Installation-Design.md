@@ -38,6 +38,6 @@ The analysis proceeds from left to right.  So the first camera is aligned such t
 
 The routine outputs a list of the azimuths, tilts and fields of view of your design as well as a sum of azimuths (without compensating for overlap).  It also provides a plot (Figure 1) of the resolutions expressed in cross-shore as well as alongshore components.  On this figure, the left and right edges of each camera’s view are indicated using matching colors (for left and right edges of each camera).  The overlap can be seen.  Not that edges that lie along the beach may plot in the negative sense, i.e. a left edge of camera 1 may aim slightly landward so get mapped in the negative direction.  
 
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/resmapDemoExampleFig.png) 	
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/resMapDemoExampleFig.png) 	
 
-_Figure 1.  Resolution maps for a hypothetical site showing the cross-shore (left) and alongshore (right) resolution maps.  Matched color dashed line pairs correspond to the left and right edges of view for each camera.  _
+_Figure 1.  Resolution maps for a hypothetical site showing the cross-shore (left) and alongshore (right) resolution maps.  Matched color dashed line pairs correspond to the left and right edges of view for each camera. _
