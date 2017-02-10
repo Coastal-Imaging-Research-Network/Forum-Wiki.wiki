@@ -11,7 +11,7 @@ CIRN
 >[Temporary Towers](Towers)  
 >[FOV and Lenses](FOV And Lenses)  
 >[Installation Design](Installation Design)  
->[Example Design](Example Design) 
+
  
 [Optical Systems](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Optical-Systems)  
 >Cables and switches  
