@@ -1,3 +1,6 @@
+[[Previous topic: Time Conventions → | Directory Naming Conventions ]] | [[Next topic: Time Conventions → | Directory Naming Conventions ]]
+
+
 The processing of finding R and C is called extrinsic calibration.  This can only be done after camera installation and requires estimation of the three viewing angles (tilt, azimuth and roll) that make up R as well as the x,y,z location of the camera in C.  This is a total of 6 unknowns.
 
 It is possible to directly measure some or all of these unknowns.  For instance, for fixed cameras located on a structure, it is usually possible to survey the camera location with sufficient accuracy to be useful, reducing the number of unknowns to 3.  While it is impossible to place a survey instrument in the middle of a camera body, the location the equivalent "pin hole" would be, you can survey to the top of the camera and estimate the vertical offset between this and the axis of the lens.  Experience has shown us that the equivalent "pin hole" location for lenses is approximately 1" toward the camera from the front surface of the lens.
@@ -15,3 +18,5 @@ Since there are 6 unknowns, we need at least 6 knowns for a solution.  Each cont
 For terrestrial applications it is typically easy to find or place an abundance of GCPs throughout the view to allow solution of camera extrinsic geometries.  This is at the heart of Structure from Motion algorithms like those from Agisoft or Pix4D.    However, surf zone images usually contain only a minimum amount of land by design, so GCP options are often limited and poorly distributed over the image, often lying in a line along the dune crest, a configuration that makes the inverse solution ill-posed.  For these cases, common for nearshore studies, we must rely on alternate sources of information to reduce the number of degrees of freedom and the requirements on GCP layout.
 
 For a fixed station, the locations of each camera are usually known by survey so that only the 3 rotation angles are still unknown.  These can be solved by nonlinear fit to at least two, but preferably at least 3-4 GCPs should be used.  If the roll of the camera can be acceptable assumed to be fixed, this leaves only 2 remaining degrees of freedom.  It is possible to find these with only one GCP, as discussed in Holman, Brodie and Spore [2017] although errors average around 10 m and can be large in the far field.  
+
+[[Previous topic: Time Conventions → | Directory Naming Conventions ]] | [[Next topic: Time Conventions → | Directory Naming Conventions ]]
