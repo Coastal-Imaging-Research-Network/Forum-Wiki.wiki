@@ -2,7 +2,7 @@ At the heart of Argus methods is an understanding of the relationships between t
 
 This section discusses each of these components of Argus photogrammetry.
 
-** [Photogrammetric Principles] (https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Photogrammetry)  
-** [Intrinsic Calibration] (https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Intrinsic Calib)  
-** [Ground Control Points] (https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/GCPs)  
-** [Extrinsic Calibration] (https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Extrinsic Calib)  
+**[Photogrammetric Principles] (https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Photogrammetry)  
+**[Intrinsic Calibration] (https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Intrinsic Calib)  
+**[Ground Control Points] (https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/GCPs)  
+**[Extrinsic Calibration] (https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Extrinsic Calib)  
