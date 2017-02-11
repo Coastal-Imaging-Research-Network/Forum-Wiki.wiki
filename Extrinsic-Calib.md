@@ -19,4 +19,4 @@ For terrestrial applications it is typically easy to find or place an abundance 
 
 For a fixed station, the locations of each camera are usually known by survey so that only the 3 rotation angles are still unknown.  These can be solved by nonlinear fit to at least two, but preferably at least 3-4 GCPs should be used.  If the roll of the camera can be acceptable assumed to be fixed, this leaves only 2 remaining degrees of freedom.  It is possible to find these with only one GCP, as discussed in Holman, Brodie and Spore [2017] although errors average around 10 m and can be large in the far field.  
 
-[[Previous topic: Time Conventions → | Directory Naming Conventions ]] | [[Next topic: Time Conventions → | Directory Naming Conventions ]]
+[[Previous topic: GCPs → | GCPs ]] 
