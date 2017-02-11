@@ -26,7 +26,7 @@ Data Processing
 >>[GCPs](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/GCPs)  
 >>[Extrinsic Calibration](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Extrinsic Calib) 
 
->[Coding Conventions](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Coding Standards)   
+>[Coding Conventions](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Coding Conventions)   
 >>[File Naming](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/File Naming Conventions)   
 >>[Directory Naming](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Directory Naming Conventions)   
 >>[Time Conventions](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Time Conventions)   
