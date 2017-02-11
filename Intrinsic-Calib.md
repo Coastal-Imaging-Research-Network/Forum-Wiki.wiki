@@ -1,4 +1,4 @@
-[[Previous topic: Time Conventions → | Directory Naming Conventions ]] | [[Next topic: Time Conventions → | Directory Naming Conventions ]]
+[[Previous topic: Photogrammetry → | Photogrammetry ]] | [[Next topic: GCPs → | GCPs ]]
 
 
 ## Intrinsic Calibration 
@@ -13,4 +13,4 @@ Here fU and fV are the focal lengths in the U and V directions, expressed in pix
 Note that the lens calibration process also computes estimates of lens distortion parameters, used to convert between image locations from the camera and those that would have been returned from a perfect camera with no lens distortion.  Some cameras such as those with fish eye lenses exhibit severe barrel distortion, for example a highly curved horizon that must be corrected for.  But even fairly accurate lenses requires calibration and distortion removal.  This process is always used but is not described further in the discussion below (see the Caltech toolbox).
 
 
-[[Previous topic: Time Conventions → | Directory Naming Conventions ]] | [[Next topic: Time Conventions → | Directory Naming Conventions ]]
+[[Previous topic: Photogrammetry → | Photogrammetry ]] | [[Next topic: GCPs → | GCPs ]]
