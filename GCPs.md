@@ -1,4 +1,4 @@
-[[Previous topic: Time Conventions → | Directory Naming Conventions ]] | [[Next topic: Time Conventions → | Directory Naming Conventions ]]
+[[Previous topic: Intrinsic Calibration → | Intrinsic Calib ]] | [[Next topic: Extrinsic Calibration → | Extrinsic Calib ]]
 
 
 Ground Control Points, or GCPs, are points whose world coordinates are known by survey and whose image coordinates can be accurately digitized from an image.  These are required for extrinsic calibration of an installed camera.
@@ -22,4 +22,4 @@ This process is used in the UAV toolbox.  A set of reference objects (small user
 
 The advantage is that these reference objects can be found automatically for every frame after the first, so no further manual action is required in analyzing a long UAV video whose aim point wanders slightly.
 
-[[Previous topic: Time Conventions → | Directory Naming Conventions ]] | [[Next topic: Time Conventions → | Directory Naming Conventions ]]
+[[Previous topic: Intrinsic Calibration → | Intrinsic Calib ]] | [[Next topic: Extrinsic Calibration → | Extrinsic Calib ]]
