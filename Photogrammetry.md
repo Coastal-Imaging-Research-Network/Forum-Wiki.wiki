@@ -1,3 +1,6 @@
+[[Previous topic: Time Conventions → | Directory Naming Conventions ]] | [[Next topic: Time Conventions → | Directory Naming Conventions ]]
+
+
 ## The Projective Matrix 
 The connection between the locations of objects in the world and their corresponding location in an image is described by photogrammetric relationships.    The form of these relationships that we use is taken from Hartley and Zisserman [2003] and uses the concept of homogeneous coordinates.  It is well described in several references but is summarized here for completeness and since many of the implementation details require this knowledge.  Much of this content is taken from a UAV methods paper by Holman, Brodie and Spore [2017].
 
@@ -38,3 +41,5 @@ The rotation matrix, R, represents the 3D rotation between world and camera coor
 The camera location, C, is a 3 by 1 vector so has 3 degrees of freedom, its 3D world location.  
 
 Further information on extrinsic calibration procedures used to solve for these matrices are found in [Extrinsic Calibration](Extrinsic-Calibration)
+
+[[Previous topic: Time Conventions → | Directory Naming Conventions ]] | [[Next topic: Time Conventions → | Directory Naming Conventions ]]
