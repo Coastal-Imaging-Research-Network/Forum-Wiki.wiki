@@ -1,4 +1,4 @@
-[[Previous topic: Understanding Image Geometry → | Image Geometry ]] | [[Next topic: Intrinsic Calibration → | Intrinsic Calib ]]
+[[Previous topic: Understanding Image Geometries → | Image Geometries ]] | [[Next topic: Intrinsic Calibration → | Intrinsic Calib ]]
 
 
 ## The Projective Matrix 
@@ -42,4 +42,4 @@ The camera location, C, is a 3 by 1 vector so has 3 degrees of freedom, its 3D w
 
 Further information on extrinsic calibration procedures used to solve for these matrices are found in [Extrinsic Calibration](Extrinsic-Calibration)
 
-[[Previous topic: Understanding Image Geometry → | Image Geometry ]] | [[Next topic: Intrinsic Calibration → | Intrinsic Calib ]]
+[[Previous topic: Understanding Image Geometries → | Image Geometries ]] | [[Next topic: Intrinsic Calibration → | Intrinsic Calib ]]
