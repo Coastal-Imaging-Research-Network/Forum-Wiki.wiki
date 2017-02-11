@@ -1,3 +1,6 @@
+[[Previous topic: Time Conventions → | Directory Naming Conventions ]] | [[Next topic: Time Conventions → | Directory Naming Conventions ]]
+
+
 Ground Control Points, or GCPs, are points whose world coordinates are known by survey and whose image coordinates can be accurately digitized from an image.  These are required for extrinsic calibration of an installed camera.
 
 They can be any identifiable feature, for example the intersection of white pavement markings or a manhole cover.  Or they can be targets that have been added to the scene for just this purpose, for example the checkerboard patterns in Figure 1.
@@ -18,3 +21,5 @@ The process is straightforward.  The camera geometry is solved using GCPs whose 
 This process is used in the UAV toolbox.  A set of reference objects (small user-defined search windows) are established in the routine initUAVAnalysis.  These are defined by a user-defined bounding box, a threshold intensity (pixels brighter than this are kept), and an equivalent xyz location.  The xyz location is found by arbitrarily assuming z = 0 and solving for [x,y] using the manually computed geometry for the first frame.  
 
 The advantage is that these reference objects can be found automatically for every frame after the first, so no further manual action is required in analyzing a long UAV video whose aim point wanders slightly.
+
+[[Previous topic: Time Conventions → | Directory Naming Conventions ]] | [[Next topic: Time Conventions → | Directory Naming Conventions ]]
