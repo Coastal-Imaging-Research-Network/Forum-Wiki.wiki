@@ -1,4 +1,4 @@
-[[Previous topic: Time Conventions → | Directory Naming Conventions ]] | [[Next topic: Time Conventions → | Directory Naming Conventions ]]
+[[Previous topic: GCPs → | GCPs ]] 
 
 
 The processing of finding R and C is called extrinsic calibration.  This can only be done after camera installation and requires estimation of the three viewing angles (tilt, azimuth and roll) that make up R as well as the x,y,z location of the camera in C.  This is a total of 6 unknowns.
