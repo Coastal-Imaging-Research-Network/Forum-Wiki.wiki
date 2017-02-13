@@ -9,7 +9,7 @@ Description: The SGS is long-term video monitoring station for studying coastal,
 
 #New Zealand
 *[Cam-Era](https://www.niwa.co.nz/our-services/online-services/cam-era) is a project established in 1997 at the National Institute of Water and Atmospheric Research (NIWA) in Hamilton, NZ. It's development was separate but parallel to Argus at OSU. Similarities and differences exist in the methods and operational details, but the science is the same.
-Several Cam-Era observatories have been established, some privately owned and maintained while others have been made publicly available by generous regional councils (e.g. Waikato Regional Council). For questions about Cam-Era, contact [Machael Allis](Michael.Allis@niwa.co.nz) at NIWA. 
+Several Cam-Era observatories have been established, some privately owned and maintained while others have been made publicly available by generous regional councils (e.g. Waikato Regional Council). For questions about Cam-Era, contact Machael Allis at NIWA (Michael.Allis@niwa.co.nz). 
 
 1. Raglan Cam-Era  
 Raglan, New Zealand  
