@@ -1,7 +1,7 @@
 [[ ← Previous topic: Sampling Goals | Sampling Goals ]] |  [[Next topic: Mounting Platforms → | Mounting Platforms ]]  
 
 ##Pixel Resolution  
- The discussion herein is extracted from the more complete summary of Argus written by Holman and Stanley (Holman and Stanley 2007)
+ The discussion herein is extracted from the more complete summary of Argus written by [Holman and Stanley (2007)](http://dx.doi.org/10.1016/j.coastaleng.2007.01.003).
 
 The imaging geometry for cameras is usually modeled by light rays passing through a pinhole (the ideal lens) onto the sensor chip located behind the pinhole at a distance given by the focal length, f, thus forming an inverted image.  The equivalent geometry is found by placing the film plane at a distance f in front of the pinhole to form a positive image.  The pixel resolution is then the ground footprint if light shone from the pinhole through any pixel onto the imaged surface.  It can be thought of as having components in both the range (the direction radially away from the camera) and cross-range (azimuthal) directions.
 
