@@ -11,12 +11,6 @@ CIRN
 >[Temporary Towers](Towers)  
 >[FOV and Lenses](FOV And Lenses)  
 >[Installation Design](Installation Design)  
-
- 
-[Optical Systems](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Optical-Systems)  
->Cables and switches  
->Field of view calculations   
->[General workflow](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/General workflow)   
 >[Cookbook](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cookbook)   
 
 Data Processing  
