@@ -3,7 +3,7 @@
 ##FOV and Lenses  
 The field of view (FOV) described the angular span seen by any camera/lens combination.  It is split into the horizontal and vertical components, HFOV and VFOV, respectively, although by the HFOV is usually meant by default.  When designing a new station, there is a usually a criterion to sample over some span of horizontal view.  For instance on a straight beach we often need to span 180 degrees.  Only a fisheye lens could see this span with a single camera (and with terrible optics) so we usually rely on using multiple cameras with slight overlap between each.  It is important to know the HFOV for different lens choices in order for us to make good decisions on the number of cameras and which lenses to use.
 
-If we know the calibrated focal length, f, of a lens/camera combination measured in pixels (for example from a Caltech lens calibration procedure), then the HFOV can be found by finding 
+If we know the calibrated focal length, f, of a lens/camera combination measured in pixels (for example from a Caltech [lens calibration](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Lenses) procedure), then the HFOV can be found by finding 
 
     HFOV = 2*atan(NU/(2*fU))      (1)
 
