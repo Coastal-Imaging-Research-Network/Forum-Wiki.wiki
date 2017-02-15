@@ -20,7 +20,7 @@ Figure 1 shows an example pixel resolution map.
 
 _Fig. 1. Cross-shore (upper) and along-shore (lower) pixel resolution maps for the “Jan van Speyk” Argus Station at Egmond, The Netherlands (from Aarninkhof, 2003). The changing resolutions of each of the five cameras at this site are apparent and result from the different lenses._  
 
-Resolution maps can be created using the routine resMap2.m in the Support-Routines repository.  The algorithm returns resolutions in two ways, in the range and cross-range directions, and in the alongshore and cross-shore directions.  
+Resolution maps can be created using the routine resMapLocal.m in the Support-Routines repository.  The algorithm returns resolutions in two ways, in the range and cross-range directions, and in the alongshore and cross-shore directions.  
 
 Holman, R. A. and J. Stanley (2007). "The history and technical capabilities of Argus." Coastal Engineering 54: 477-491.
 
