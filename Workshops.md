@@ -2,5 +2,5 @@
 
 Add text describing workshops
 
-[2016 Argus Workshop](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/2016-Argus-Workshop)
-[2017 Argus Boot camp](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/2016-Argus-Workshop)
+[2016 Argus Workshop](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/2016-Argus-Workshop)  
+[2017 Argus Boot camp](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/First-Argus-Boot-Camp)  
