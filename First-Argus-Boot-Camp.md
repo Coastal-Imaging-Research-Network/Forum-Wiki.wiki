@@ -1,4 +1,4 @@
-[[ ← Previous topic: 2016 Workshop | 2016-Argus-Workshop]] |  [[Next topic: CIRN Research | CIRN-Research  →]]  
+[[ ← Previous topic: 2016 Workshop | 2016-Argus-Workshop]] |  [[Next topic: CIRN Research →| CIRN-Research ]]  
 # Draft agenda
 
 ##Monday, 27 March, 2017
