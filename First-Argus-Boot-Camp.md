@@ -41,7 +41,7 @@
 12:00	Lunch	
 
 1:00	Rob H 	– Image Products (timex, bright, etc)  
-1:40 	Rob H	– building rectifications of image products 
+1:40 	Rob H	– building rectifications of image products  
 2:20	Rob H	– Pixel time series and pixel tools  
 
 3:15	All	– PRACTICUM – designing and extracting Argus products from a UAV video  
