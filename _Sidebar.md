@@ -4,13 +4,13 @@ CIRN
 >[CIRN Research and Workshops](CIRN Research)  
 >[Existing Monitoring Stations](Sites)    
 
-[Designing a Station ](Station Design)  
->[Sampling Goals](Sampling Goals)  
->[Pixel Resolution](Pixel Resolution)  
->[Fixed Mounting Platforms](Mounting Platforms)  
->[Temporary Towers](Towers)  
->[FOV and Lenses](FOV And Lenses)  
->[Installation Design](Installation Design)  
+[Designing a Station ](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Station-Design)  
+>[Sampling Goals](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Sampling-Goals)  
+>[Pixel Resolution](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Pixel-Resolution)  
+>[Fixed Mounting Platforms](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Mounting-Platforms)  
+>[Temporary Towers](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Towers)  
+>[FOV and Lenses](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/FOV-And-Lenses)  
+>[Installation Design](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Installation-Design)  
 >[Cookbook](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cookbook)   
 
 Data Processing  
