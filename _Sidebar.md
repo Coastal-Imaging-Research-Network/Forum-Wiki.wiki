@@ -16,9 +16,9 @@ CIRN
 Data Processing  
 >[Understanding Image Geometries](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Image Geometries)    
 >>[Photogrammetry](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Photogrammetry)  
->>[Intrinsic Calibration](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Intrinsic Calib)  
+>>[Intrinsic Calibration](Intrinsic Calib)  
 >>[GCPs](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/GCPs)  
->>[Extrinsic Calibration](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Extrinsic Calib) 
+>>[Extrinsic Calibration](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Extrinsic-Calib) 
 
 >[Coding Conventions](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Coding Standards)   
 >>[File Naming](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/File Naming Conventions)   
