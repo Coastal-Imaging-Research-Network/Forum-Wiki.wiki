@@ -17,8 +17,8 @@ The goal of the boot camp is to provide both the background and hands on experie
 
 10:25	Coffee Break
 
-10:45	Rob H 	– Lens distortion  
-11:05	All 	– PRACTICUM – UAV Lens Calibration  
+10:40	Rob H 	– Lens distortion  
+11:00	All 	– PRACTICUM – GitHub, File Organization, & UAV Lens Calibration  (Allison)
 
 12:30	Lunch
 
