@@ -11,7 +11,6 @@ The goal of the boot camp is to provide both the background and hands on experie
 8:50	Rob	– Background and History of Argus  
 9:10	Meg 	– CIRN - now and future plans  
 
-### Nearshore Remote Sensing  
 9:25	John S 	– How cameras work  
 9:45	Rob H 	–	Camera model and homogeneous coordinates  
 
