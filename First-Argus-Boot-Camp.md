@@ -23,7 +23,7 @@ The goal of the boot camp is to provide both the background and hands on experie
 12:30	Lunch
 
 1:15	John and Nick 	– UAV flight class  
-1:45	All	– PRACTICUM – UAV flight and data collection  
+1:45	All	– PRACTICUM – UAV flight and data collection  (John, Rob, Shawn, Nick)
 3:00	Rob H	– Geometry solution approaches  
 3:30	Rob H	– Virtual GCPs  
 
