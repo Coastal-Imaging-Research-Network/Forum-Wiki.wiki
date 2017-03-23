@@ -40,7 +40,7 @@ The goal of the boot camp is to provide both the background and hands on experie
 
 10:30	Coffee Break
 
-10:50	All 	– PRACTICUM – make a rectification
+10:50	All 	– PRACTICUM – make a rectification (Kate)
 
 12:00	Lunch	
 
@@ -48,18 +48,18 @@ The goal of the boot camp is to provide both the background and hands on experie
 1:40 	Rob H	– building rectifications of image products  
 2:20	Rob H	– Pixel time series and pixel tools  
 
-3:15	All	– PRACTICUM – designing and extracting Argus products from a UAV video  
+3:15	All	– PRACTICUM – designing and extracting Argus products from a UAV video (Shawn)  
 
 ## Wednesday, 29 March, 2017  
 8:30	coffee and snacks 
 
 ### cBathy  
 9:00	Rob H	– The cBathy algorithm  
-10:00	All	– PRACTICUM – cBathy analysis from UAV data   
+10:00	All	– PRACTICUM – cBathy analysis from UAV data (Rob, Kate, Meg)   
 11:00	Rob H 	– cBathy debugging capabilities  
 12:00	Meg and Kate 	– Closing comments  
 
-12:10	Lunch
+12:10	Lunch (on your own)
 
 1:00++	All	– Informal discussions and work groups.
 
