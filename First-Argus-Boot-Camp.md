@@ -23,13 +23,13 @@ The goal of the boot camp is to provide both the background and hands on experie
 12:30	Lunch
 
 1:15	John and Nick 	– UAV flight class  
-1:45	All	– PRACTICUM – UAV flight and data collection (John, Rob, Shawn, Nick)
+1:45	All	– PRACTICUM – UAV flight and data collection (John, Rob, Shawn, Nick)  
 3:00	Rob H	– Geometry solution approaches  
 3:30	Rob H	– Virtual GCPs  
 
 3:45	Coffee Break
 
-4:00	All	– PRACTICUM – Solving UAV geometries
+4:00	All	– PRACTICUM – Solving UAV geometries (Meg)
 
 ##  Tuesday, 28 March, 2017   
 8:30	coffee and snacks  
@@ -40,7 +40,7 @@ The goal of the boot camp is to provide both the background and hands on experie
 
 10:30	Coffee Break
 
-10:50	All 	– PRACTICUM – make a rectification and merge
+10:50	All 	– PRACTICUM – make a rectification
 
 12:00	Lunch	
 
