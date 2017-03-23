@@ -4,14 +4,14 @@ The goal of the boot camp is to provide both the background and hands on experie
 
 # Draft agenda
 
-##Monday, 27 March, 2017
+## Monday, 27 March, 2017
 8:00	coffee and snacks  
 8:30	Kate, Meg 	– Welcome, goals and logistics  
 8:45	Jeff W	– Welcome to the FRF  
 8:50	Rob	– Background and History of Argus  
 9:10	Meg 	– CIRN - now and future plans  
 
-###Nearshore Remote Sensing
+### Nearshore Remote Sensing  
 9:25	John S 	– How cameras work  
 9:45	Rob H 	–	Camera model and homogeneous coordinates  
 
@@ -31,7 +31,7 @@ The goal of the boot camp is to provide both the background and hands on experie
 
 4:00	All	– PRACTICUM – Solving UAV geometries
 
-##Tuesday, 28 March, 2017  
+##  Tuesday, 28 March, 2017   
 8:30	coffee and snacks  
 9:00	John S 	– Data archiving and naming conventions and organizing our lab data sets  
 9:30	John S, Shawn? 	– extracting frames from video  
@@ -50,10 +50,10 @@ The goal of the boot camp is to provide both the background and hands on experie
 
 3:15	All	– PRACTICUM – designing and extracting Argus products from a UAV video  
 
-##Wednesday, 29 March, 2017
+## Wednesday, 29 March, 2017  
 8:30	coffee and snacks 
 
-###cBathy
+### cBathy  
 9:00	Rob H	– The cBathy algorithm  
 10:00	All	– PRACTICUM – cBathy analysis from UAV data   
 11:00	Rob H 	– cBathy debugging capabilities  
@@ -63,7 +63,7 @@ The goal of the boot camp is to provide both the background and hands on experie
 
 1:00++	All	– Informal discussions and work groups.
 
-#Preparation and what to bring
+# Preparation and what to bring
 This short course is designed to be hands on, carrying out a full suite of analyses on data that you will collect from UAVs during the course.  So it will be important to arrive prepared, as per below:  
 * Argus algorithms are currently written in Matlab.  Everyone should have a licensed copy of matlab on their laptop and we expect reasonable fluency.  For students with less comfort in Matlab, we can work in teams.
 * You should have downloaded all of the CIRN toolboxes from the [CIRN GitHub site](https://github.com/Coastal-Imaging-Research-Network) and have them in your matlab path.
