@@ -62,8 +62,8 @@ The goal of the boot camp is to provide both the background and hands on experie
 1:00++	All	– Informal discussions and work groups.
 
 # Preparation and what to bring
-This short course is designed to be hands on, carrying out a full suite of analyses on data that you will collect from UAVs during the course.  So it will be important to arrive prepared, as per below:  
-* Argus algorithms are currently written in Matlab.  Everyone should have a licensed copy of matlab on their laptop and we expect reasonable fluency.  For students with less comfort in Matlab, we can work in teams.
-* You should have downloaded all of the CIRN toolboxes from the [CIRN GitHub site](https://github.com/Coastal-Imaging-Research-Network) and have them in your matlab path.
+This boot camp is designed to be hands on, carrying out a full suite of analyses on data that you will collect from UAVs during the course.  So it will be important to arrive prepared, as per below:  
+* Argus algorithms are currently written in Matlab.  Everyone should have a licensed copy of Matlab on their laptop including the Statistics and Machine Learning Toolbox. We expect attendees to have reasonable Matlab fluency.  For students with less comfort in Matlab, we can work in teams.
+* You should have downloaded all of the CIRN toolboxes from the [CIRN GitHub site](https://github.com/Coastal-Imaging-Research-Network) and have them in your Matlab path.
 * You should download the [Caltech lens distortion toolbox](https://www.vision.caltech.edu/bouguetj/calib_doc/)
 * You should have enough disk space to handle some multi GB data files.
