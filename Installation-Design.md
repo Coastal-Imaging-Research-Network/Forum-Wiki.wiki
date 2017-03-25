@@ -1,13 +1,13 @@
 [[ ← Previous topic: FOV and Lenses | FOV and Lenses ]]   
 
-##Installation Design
+## Installation Design
 The primary goal of an installation design is to select appropriate cameras and lenses to yield adequate pixel resolution over a design world space.  Usually the target sampling space has cross-shore and longshore extents and there may be a worst-case required pixel resolution.  Since camera resolution degrades with range, designing for a minimum resolution at the furthest range implies that near ranges will be highly over-sampled.  Pixel tools are based on the assumption that most analyses do not require retention of all of the sampled pixels, so only data from the required pixels are retained.  Pixels tools are described [elsewhere].
 
 The steps in an installation design are 1) define a local coordinate system and the region to be sampled in local coordinates, 2) determine the camera location in that coordinate system, 3) choose a specific type of camera, and 4) choose specific lenses.  The process is often iterative, as different options are explored. 
 
 A matlab routine ArgusDesignDemo.m is included under Support-Routines, which goes through the steps of an installation design. It is described in further detail below. 
 
-###1.  Local Coordinate System
+### 1.  Local Coordinate System
 This is really a personal choice.  For Argus installations, we have always defined a local coordinate system in meters with the positive x axis pointing offshore, positive z oriented up, and positive y to the left as you look out to sea (forming a right-hand coordinate system).  We usually choose the origin to be some convenient local location, a benchmark, or even the location of one of the cameras.  Once chosen, all analyses will be expressed in these units.  It is useful to have a routine to convert from local to geographic coordinates.  In the CIL we have our own routines called Argus2LatLong etc.  It can be useful to define your vertical datum to be compatible with tidal data to allow simpler rectification and tidal corrections.
 
 Some people choose to use geographic coordinates directly, usually local UTM coordinates.  However, numbers are usually of order 10^6 so not convenient for labeling axes or for anything really.  Also, some nonlinear search routines in Argus analyses will lose accuracy if large x-y coordinates are used.  You should use lat-long values since these are not a rectilinear system.  
@@ -16,17 +16,17 @@ Having defined the coordinate system, you can then define the sampling region of
 
 As an example, the coordinate system at the Field Research Facility at Duck, NC, was defined when the site was established and has the x origin well behind the dune and the y origin at the south property line such that all areas of interest had positive x and y coordinates.  The pier at the center of the property is roughly at y = 500 m and a sensible area of interest is y values between 0 and 1000 m and x values from 50 (roughly the dune crest) to 500 m.  With improved cameras, we have recently designed a span of 750 m on either side of the pier and an offshore limit of 800 m.  
 
-###2.  Camera Location
+### 2.  Camera Location
 The criteria for selecting an appropriate camera location are discussed in [Fixed Mounting Platforms](Mounting Platforms).  For site design and the creation of a resolution map for planning, you will mainly need to decide on the planned 3D location of the installed cameras, measured in local coordinates.
 
-###3.  Camera Selection.  
+### 3.  Camera Selection.  
 There are several factors in choosing a camera.  The first is the protocol.  The CIL has used FireWire and GigE cameras recently but each change of protocol has required a large investment in reprogramming our collection software.  Typically we (well, mostly John Stanley) find that while cameras generally follow the operations listed in manuals, running a suite of six of so cameras in a synchronized mode for long durations tends to reveal many idiosyncrasies.  Users should choose a camera type that allows robust and reliable collection.  A discussion of camera choices is contained [here](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Cameras).
 
 Perhaps the most important factor is the number of pixels in the sensor (or the number of MegaPixels listed by the manufacturer).  In the photogrammetry discussions these are described by NU and NV, the number of columns and rows in each image.  Obviously the greater the number of pixels, the better the resolution of each camera (recalling that a lens of comparable quality is required).  In some cases, the best way to achieve enough resolution for very distant views (far down a beach) is to use high res cameras.  
 
 The physical size of the camera and its power requirements may also factor into decisions.  Cameras have become very small, so require only small housings and installation footprint.  Recall that the smaller the chip size (not the camera size), the small the lens focal length that is required for any desired field of view.  At times the available choices can be limited.  
 
-###4 Selection of Lenses and Number of Cameras  
+### 4 Selection of Lenses and Number of Cameras  
 The task now is to make decisions on the required number of cameras and also the selection of lenses.  This is primarily based on an estimate of required pixel resolution and span of sampling.  A matlab routine ArgusDesignDemo.m is included under Support Routines to use as a guide and is described below.
 
 The process starts with defining the study region of interest as a vector
