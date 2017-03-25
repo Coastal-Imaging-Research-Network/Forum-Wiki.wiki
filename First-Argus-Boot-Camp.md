@@ -32,7 +32,7 @@ The goal of the boot camp is to provide both the background and hands on experie
 ##  Tuesday, 28 March, 2017   
 8:30	coffee and snacks  
 9:00	John S 	– Data archiving and naming conventions and organizing our lab data sets  
-9:30	John S, Shawn? 	– extracting frames from video  
+9:30	John S and Shawn	– extracting frames from video  
 9:45	Rob H 	– continued discussion of geometries  
 10:00	Rob H 	– Rectification and merges  
 
