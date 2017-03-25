@@ -1,4 +1,4 @@
-[[Previous topic: File Naming Conventions → | File Naming Conventions ]]  | [[Next topic: Time Conventions → | Time Conventions ]]
+[[ ← Previous topic: File Naming Conventions| File Naming Conventions ]]  | [[Next topic: Time Conventions → | Time Conventions ]]
 
 
 # Data Locations and Data File Naming Conventions
@@ -54,4 +54,4 @@ Examples of processed pixel instruments include cBathy, vBar and runup where the
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/codingAndDocumentationStandards/Figure1.png)
 Figure 1.  Merged snapshot showing the fields of view of the six primary cameras installed during the upgrade to argus02b in 2015.  
 
-[[Previous topic: File Naming Conventions → | File Naming Conventions ]]  | [[Next topic: Time Conventions → | Time Conventions ]]
+[[ ← Previous topic: File Naming Conventions | File Naming Conventions ]]  | [[Next topic: Time Conventions → | Time Conventions ]]
