@@ -1,4 +1,4 @@
-[[Previous topic: Directory Naming Conventions → | Directory Naming Conventions ]]  | [[Next topic: Common Variable Names → | Common Variable Names ]]
+[[ ← Previous topic: Directory Naming Conventions | Directory Naming Conventions ]]  | [[Next topic: Common Variable Names → | Common Variable Names ]]
 
 Argus measurement capabilities require good control of time and space.  While spatial control and image geometry solution occupies a lot of research focus, understanding time standards is also very important.  Argus must be accurate to small fractions of a second in order to be synchronous with other instruments and must be organized in a way that works for decades over multiple time zones.
 
@@ -11,4 +11,4 @@ The time standard adopted by the CIL has been epoch time, the number of seconds 
 
 That said, epoch time is often inconvenient for matlab analysis and display.  Thus routines are supplied to convert to and from datenum.  These are epoch2Matlab and matlab2Epoch.
 
-[[Previous topic: Directory Naming Conventions → | Directory Naming Conventions ]]  | [[Next topic: Common Variable Names → | Common Variable Names ]]
+[[ ← Previous topic: Directory Naming Conventions | Directory Naming Conventions ]]  | [[Next topic: Common Variable Names → | Common Variable Names ]]
