@@ -1,13 +1,13 @@
 [[ ← Previous topic: Argus sites | Argus-Sites ]] |  [[Next topic: CIRN short term sites → | CIRN-Short-term-sites ]]
 
-#Europe
+# Europe
 1. [Senigallica Speculator (SGS)] (SGS)  
 Senigallia, Italy  
 Owner: Universita Politechnica delle Marche/U.S. Naval Research Laboratory  
 Description: The SGS is long-term video monitoring station for studying coastal, estuarine, and riverine processes at the Misa River mouth on the Adriatic. Cameras are mounted on a harbor security camera pole at 25 m above sea level. Full frame video data are collected at 2 Hz for 10 minutes every hour during daylight hours.
 
 
-#New Zealand
+# New Zealand
 *[Cam-Era](https://www.niwa.co.nz/our-services/online-services/cam-era) is a project established in 1997 at the National Institute of Water and Atmospheric Research (NIWA) in Hamilton, NZ. It's development was separate but parallel to Argus at OSU. Similarities and differences exist in the methods and operational details, but the science is the same.
 Several Cam-Era observatories have been established, some privately owned and maintained while others have been made publicly available by generous regional councils (e.g. Waikato Regional Council). For questions about Cam-Era, contact Michael Allis at NIWA. 
 
