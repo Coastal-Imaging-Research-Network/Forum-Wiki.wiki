@@ -1,7 +1,7 @@
 [[Previous topic: File Naming Conventions → | File Naming Conventions ]]  | [[Next topic: Time Conventions → | Time Conventions ]]
 
 
-Data Locations and Data File Naming Conventions
+# Data Locations and Data File Naming Conventions
 
 When data collection first started at the CIL with a single station at Duck, NC, it was not difficult to remember where the data were stored or what types of images were being collected.  However, with continuing multi-year then multi-decade collection at Duck, then the expansion into new stations spanning many time zones, and the growth of new types of data collection like brightest and darkest images or pixel time stacks, it became evident that if a clear organization was not developed and good conventions adopted, we would often struggling to keep track of everything.  New users will undoubtedly face this same issue, especially if the work is being done by graduate students who will eventually leave and take with them the only memory of where and what everything is.  
 
