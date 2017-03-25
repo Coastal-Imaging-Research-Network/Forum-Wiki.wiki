@@ -90,7 +90,7 @@ Afternoon Sports Event 	– Details TBA
 8:30	coffee and snacks  
 ### Stations and Sites  
 9:00	Mick Haller	- Update on radar work  
-9:00+	Shawn Harrison 	– Observations of the Geomorphology of an Ebb-Tidal Delta (Raglan) 
+9:00+	Shawn Harrison 	– Observations of the Geomorphology of an Ebb-Tidal Delta (Raglan)  
 9:20	Stefan Aarninkhof  	– The Sand Engine: Outcomes of five years integrated coastal research  
 9:50	Jantien Rutten	- Sandbar behavior along a man-made curved coast  
 10:10	Luciano Soldini 	– “Sena Gallica Speculator (SGS): A new coastal video monitoring station on the Adriatic Sea (Italy)  
