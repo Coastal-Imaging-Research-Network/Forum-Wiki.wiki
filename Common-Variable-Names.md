@@ -1,4 +1,4 @@
-[[Previous topic: Time Conventions → | Directory Naming Conventions ]]
+[[ ← Previous topic: Time Conventions | Directory Naming Conventions ]]
 
 
 ## Common Variable Names
@@ -13,4 +13,4 @@ A number of variables are usually represented by certain symbols, by convention.
 * K ---------- 3 by 3 matrix of the intrinsic parameters for a camera/lens
 * R ---------- 3 by 3 rotation matrix (relative orientation of camera/world cords
 
-[[Previous topic: Time Conventions → | Directory Naming Conventions ]]
+[[ ← Previous topic: Time Conventions | Directory Naming Conventions ]]
