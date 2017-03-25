@@ -22,7 +22,7 @@ Conversion from world to image coordinates is straightforward through equation (
 
 The routines findUV and findXYZ carry out these calculations.  Note that both use the m format of the image geometry.  Both routines are included in the Support-Routines repository.  There are special versions of these routines in the UAV repository that are based on equation (1) and build up P from its component parts, as described below.
 
-##The Composition of the Projective Matrix.
+## The Composition of the Projective Matrix.
 
 The projective matrix is composed of three factor matrices,
 
