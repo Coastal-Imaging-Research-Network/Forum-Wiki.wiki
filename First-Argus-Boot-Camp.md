@@ -2,6 +2,9 @@
 
 The goal of the boot camp is to provide both the background and hands on experience in working with coastal imaging, so users will collect UAV data and process it using the UAV and cBathy toolboxes.
 
+To download material for the workshop, click [HERE](https://drive.google.com/drive/folders/0B-jtsO_jNnBfdGlKUXRmdW9INU0?usp=sharing) (request access to coastalImagingResearchNetwork@gmail.com)
+
+
 # Draft agenda
 
 ## Monday, 27 March, 2017
