@@ -32,8 +32,7 @@ The goal of the boot camp is to provide both the background and hands on experie
 ##  Tuesday, 28 March, 2017   
 8:30	coffee and snacks  
 9:00	John S 	– Data archiving and naming conventions and organizing our lab data sets  
-9:30	John S and Shawn	– extracting frames from video  
-9:45	Rob H 	– continued discussion of geometries  
+9:30	John S and Shawn	– extracting frames from video   
 10:00	Rob H 	– Rectification and merges  
 
 10:30	Coffee Break
@@ -43,10 +42,9 @@ The goal of the boot camp is to provide both the background and hands on experie
 12:00	Lunch	
 
 1:00	Rob H 	– Image Products (timex, bright, etc)  
-1:40 	Rob H	– building rectifications of image products  
-2:20	Rob H	– Pixel time series and pixel tools  
+1:40	Rob H	– Pixel time series and pixel tools  
 
-3:15	All	– PRACTICUM – designing and extracting Argus products from a UAV video (Shawn)  
+2:45	All	– PRACTICUM – designing and extracting Argus products from a UAV video (Shawn)  
 
 ## Wednesday, 29 March, 2017  
 8:30	coffee and snacks 
