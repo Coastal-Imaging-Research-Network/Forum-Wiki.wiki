@@ -1,8 +1,10 @@
 [[ ← Previous topic: 2016 Workshop | 2016-Argus-Workshop]] |  [[Next topic: CIRN Research →| CIRN-Research ]]  
 
-The goal of the boot camp is to provide both the background and hands on experience in working with coastal imaging, so users will collect UAV data and process it using the UAV and cBathy toolboxes.
+Thank you to everyone who organized and attended the 1st Annual CIRN Bootcamp, held March 27-29, 2017 at the USACE Field Research Facility in Duck, NC. It was a huge success!
 
-To download material for the workshop, click [HERE](https://drive.google.com/open?id=0B-jtsO_jNnBfWlJyRDRMVjRiQTA) (request access to coastalImagingResearchNetwork@gmail.com)
+The goal of the boot camp was to provide both the background and hands on experience in working with coastal imaging for new users. Attendees collected UAV data of the surf-zone at the FRF, then learned how to process and analyze the data using the UAV and cBathy toolboxes.
+
+To download the workshop materials, click [HERE](https://drive.google.com/open?id=0B-jtsO_jNnBfWlJyRDRMVjRiQTA) (request access to coastalImagingResearchNetwork@gmail.com)
 
 
 # Draft agenda
