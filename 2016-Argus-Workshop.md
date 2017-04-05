@@ -1,4 +1,4 @@
-[[ ← Previous topic: CIRN Research | CIRN-Research ]] |  [[Next topic: 2017 Bootcamp → | https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/First-Argus-Boot-Camp]]   
+[[ ← Previous topic: CIRN Research | CIRN-Research ]] 
 
 This page contains material from the 2016 Argus workshop that was held at the U.S. Army Corps of Engineers Field Research Facility in Duck, NC from 20-23 September, 2016. While the talks are being made publicly available to encourage collaboration and the spread of knowledge, please note remember that many of the talks represent research in progress. If you are interested in a particular topic, please contact the author about possibilities for collaboration.
 
