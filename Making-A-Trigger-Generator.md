@@ -1,3 +1,5 @@
+[[Next topic: Testing Your Trigger Generator → | Testing-Your-Trigger-Generator ]] 
+
 # Making A Trigger Generator #
 A good external trigger generator for image collection would have several important properties.
 * Stable. Same pulse rate day in, day out.
@@ -210,3 +212,4 @@ void loop() {
 }
 
 
+[[ ← Previous topic: UAVs | UAVs ]] | [[Next topic: Testing Your Trigger Generator → | Testing-Your-Trigger-Generator ]] 
