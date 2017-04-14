@@ -1,3 +1,5 @@
+[[Next topic: Making A Trigger Generator → | Making-A-Trigger-Generator ]]  
+
 # Camera Triggering #
 For general image viewing, it is not important if all the cameras at a site take images at exactly the same time. However, for quantitative measurements crossing camera image boundaries it is important that images are collected together. For many intra-camera data collections (cBathy stacks are a prime example) the image timing is also critical. Nothing is ever perfect, so an understanding of the timing errors involved in triggering cameras is also necessary.
 
@@ -52,3 +54,4 @@ For GigE cameras, the embedded frame time is based on the camera's internal cloc
 
 When using FireWire cameras in quantities that require more than one FireWire bus, it is important to remember that the bus time on a FireWire bus is not synchronized to any other FireWire bus. For example, Point Grey sells a PCI FireWire adapter that has two buses. Unfortunately they did not use a single oscillator (crystal) to run both bus interfaces, and thus one FireWire card has two buses that drift in time relative to each other. This means that cameras on different buses will not self-synchronize and time-series collections across a multiple camera system may have significant time errors between cameras. 
 
+[[Next topic: Making A Trigger Generator → | Making-A-Trigger-Generator ]]  
