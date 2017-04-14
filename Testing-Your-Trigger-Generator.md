@@ -1,3 +1,5 @@
+[[ ← Previous topic: Making A Trigger Generator | Making-A-Trigger-Generator ]] 
+
 # Testing Your Trigger Generator #
 
 After you have built an external trigger generator for your cameras, it is important to test it. There are two parts to testing, of course.
@@ -54,3 +56,4 @@ When you power up you should see a rapidly increasing count. Aim and shoot and s
 For an example of how multiplexing the display works, set the camera to increasingly shorter integration times. At some point, if you can get the cameras fast enough you will start to see just a few digits in the image and the rest will start to disappear (which ones depends on when the image is taken). As some point you will see just one. Science roks, huh! 
 
 
+[[ ← Previous topic: Making A Trigger Generator | Making-A-Trigger-Generator ]] 
