@@ -1,4 +1,4 @@
-[[Next topic: Testing Your Trigger Generator → | Testing-Your-Trigger-Generator ]] 
+[[ ← Previous topic: Triggers | Triggers ]] | [[Next topic: Testing Your Trigger Generator → | Testing-Your-Trigger-Generator ]] 
 
 # Making A Trigger Generator #
 A good external trigger generator for image collection would have several important properties.
@@ -212,4 +212,4 @@ void loop() {
 }
 
 
-[[ ← Previous topic: UAVs | UAVs ]] | [[Next topic: Testing Your Trigger Generator → | Testing-Your-Trigger-Generator ]] 
+[[ ← Previous topic: Triggers | Triggers ]] | [[Next topic: Testing Your Trigger Generator → | Testing-Your-Trigger-Generator ]] 
