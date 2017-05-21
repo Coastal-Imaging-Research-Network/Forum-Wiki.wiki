@@ -45,5 +45,11 @@ Status: Awaiting repair
 
 
 
+# USA  
+1. [Santa Cruz Cam (SCC)](https://walrus.wr.usgs.gov/sc/)  
+Santa Cruz, California    
+Owner: U.S. Geological Survey, Pacific Coastal and Marine Science Center (Contact: Shawn Harrison: srharrison@usgs.gov)  
+Description: The SCC is (newly established) long-term video monitoring station test-bed for remote sensing coastal change. The station has two cameras mounted on top of a hotel at 36 m above sea level. The fields of view are disjoint, with Camera 1 facing towards the East overlooking Main beach and boardwalk while Camera 2 looks towards the South overlooking Cowells beach. The region of interest is known for interannual and seasonal morphodynamic behavior including the intermittently open/closed San Lorenzo River mouth and large sediment lobes that move around the headland into Cowells beach. Full frame video data are collected at 2 Hz for 10 minutes every hour during daylight hours for Argus image products, and pixel instruments gather wave run-up, vBar, and cBathy stacks every hour during daylight. 
+
 
 
