@@ -1,38 +1,27 @@
+# Background  
+After hearing a [talk](ftp://cil-ftp.oce.orst.edu/pub/ArgusMeetings/2016-Duck/Day2/1_StanleyArgus12.pptx) by John Stanley at the [2016 Argus workshop](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/2016-Argus-Workshop) on how to make a low-cost, high-quality Argus system, I was inspired to make one myself. Prior to this adventure I had no experience with camera station hardware but had used extensively imagery from an existing camera station dataset. 
 
-## _Shawn's 1st time_  
-A step-by-step account of building a GigE camera observatory, without prior knowledge of the hardware side of camera systems. 
+# Ingredients  
+Cameras: (2) Point Grey Blackfly 5MP GigE (BFLY-PGE-50S5C-C)   
+Lenses: Fujinon HF12.5A-1 and Fujinon HF8X-5M  
+Controller: Odroid-XU4 running Ubuntu Mate 16.04 (OS on 64GB eMMC chip and data archive on 1TB SSD external drive)   
+LAN Hub: Netgear Prosafe GS105 5-port GigE hub  
+Power: 12VDC lead-acid battery with 5VDC step-down converter to Odroid (connected to battery tender)  
+Network: Verizon 4G MiFi Jetpack 7730L with static IP (unlimited data for $40/month)   
+Web Relay thermometer and power state monitor  
+Camera housings: APG 24C-AH with 7” and 8.5” barrels  
 
-### Background
-After using imagery from an established 2-camera observation system, I decided that I wanted to learn how to build my own camera system. I was further inspired by a [talk](ftp://cil-ftp.oce.orst.edu/pub/ArgusMeetings/2016-Duck/Day2/1_StanleyArgus12.pptx) given by John Stanley at the [2016 Argus workshop](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/2016-Argus-Workshop) on how to make a low-cost, high-quality Argus system for <$2500/camera. This page serves to document my adventure, so that anyone can repeat the build. Please keep in mind that I am new to the world of camera hardware and never attempted to build a camera system before. As such, there are certainly many more graceful solutions possible and comments/suggestions are welcome. 
+# Description  
+The cameras+lenses are each housed in a weatherproof housing entered by two cables: a GPIO power cable and a cat6 ethernet cable. The guts of the system are housed in a separate weatherproof box which can be mounted several meters from the cameras. The cameras are both controlled by a single Odroid XU4 running Ubuntu Mate linux. John Stanley’s GigE demon “hotm” is used to manage the camera settings, video streams, image capture and processing images into image products and stacks. Dumps, products and stacks are stored on the data archive, while products and stacks are transferred to the office via rsync over ssh.  
 
-### Initial Constraints
-In the beginning of this project, my desire to build a camera trumped my actual budget for one, which was non-existent. So, low-cost was a must. Whenever possible I chose to use parts that we had on-hand. Also, I worked under the notion that if I could just get a single camera to behave, then I could gain support by the financial powers-that-be to complete the final product, which I foresee would be a 2-3 camera system. 
+The first installation of this build was established on the roof of a hotel in Santa Cruz, CA ([See Santa Cruz Cam (SCC)](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/CIRN-Long-term-sites)). The SCC station is intended as a long-term monitoring site and a test-bed location for implementations of new techniques for remote sensing coastal change by U.S. Geological Survey's Pacific Coastal and Marine Science Center. The region of interest is known for seasonal and interannual morphodynamic behavior including the intermittently open/closed San Lorenzo River mouth and large sediment lobes that move around the headland into Cowells beach. Full frame video data are collected at 2 Hz for 10 minutes every hour during daylight hours for Argus image products, and pixel instruments gather wave run-up, vBar, and cBathy stacks every hour during daylight.
 
-The location that I eventually want to install the system is a permanent steel-beam communications tower nearly 200' above ground level. The tower has other equipment installed which is powered and controlled via a server room at the tower's base. Internet connectivity is also available at the tower. The availability of power and internet reduce the constraints on the observatory build. In situations without access to power and cabled internet, this build could be modified to run from 12V DC power and a "MyFi" (4G) cellular data plan. Space in a server room also enables the build to run from a dedicated desktop/laptop computer, rather than trying to minimize the sapce requirements of the computer using something like a [Odriod XU4](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G143452239825). 
-I must admit that the idea of creating a self-supported tiny observatory is very attractive, but as this is my first time I chose to walk with _baby steps_. 
+# Further Considerations  
+Camera Movement - Video is not transferred to the office, so the pixel instrument coordinates for stack extraction rely on the camera geometry to be known. If camera movement occurs, the geometry must be recalculated at the office and a pixel instrument coordinates list sent to the station computer for stack extraction on the next collection. This is handled semi-automatically on the office computer.  
 
-### Plan
-<insert schematic diagram here>
+Heat - the weatherproof housings (camera and guts) have no shelter from the hot California summer sun. I've noticed the Odroid has turned itself off a few times after the internal temperature exceeds ~180F. Not yet sure how to increase cooling while keeping out the humid, salty sea air. 
 
-### Hardware
-Given that the camera(s) would eventually be mounted atop a 200'+ tower and controlled by a computer at the base of the tower, I chose a Gigabit-Ethernet ('GigE') camera. In contrast to USB3, in which signals deteriorate over distances beyond 5m, GigE is rated to transmit data over distances up to 100m through Cat5 or Cat6 ethernet cable. 
-
-John Stanley spoke highly of Point Grey cameras in general, and suggested that the Blackfly might be a good choice. I went with the 5MP color CCD version ([BFLY-PGE-50H5C-C ](https://www.ptgrey.com/blackfly-50-mp-color-gige-poe-sharp-rj32s4aa0dt)), but there are many other options available to suit your needs. 
-
-My eventual target was located between 1km and 3 km from the camera. To balance the demand for fine resolution and field of view, I decided to go with a 12.5 mm lens and hope to expand the field of view by using multiple cameras (ideally 3) with slightly-overlapping fields of view. After a lifetime of experience with building camera systems, John Stanley offered the advice: "Unless the lens says 'Fujinon', it's probably a problem lens." So I went with a Fujinon lense that fit my camera. 
-
-< THIS PAGE IS UNDER CONSTRUCTION!! Please come back soon... >  
- 
-
-
-
-
-
-
-
-
-
-
+Memory Buffer - We had initially though that a single Odroid XU4 would only be able to control a single camera, but were actually able to get it to run two cameras. Depending on the collection frame rate and power load, it might be better to use an additional Odroid (they're ~$65 each). 
 
 
 
