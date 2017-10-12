@@ -19,7 +19,7 @@ There is a better way, today. The java API in Matlab allows access to an object 
 
     function time = epochtime()
     poo = javaObject('java.util.Date');
-    time = poo.getTime/1000;
+    time = floor(poo.getTime/1000);
 
 Very simple. And right.
 
