@@ -9,6 +9,21 @@ Local site owner: OSU
 Location of site: Duck, NC  
 Local site owner: U.S. Army Corps of Engineers  
 
+3. [Santa Cruz, Dream Inn](https://walrus.wr.usgs.gov/sc/)  
+Santa Cruz, California  
+Owner: U.S. Geological Survey, Pacific Coastal & Marine Science Center  
+Contact: Shawn Harrison, srharrison@usgs.gov  
+Description: Two 5MP cameras sit on the roof of the Dream Inn hotel overlooking the Santa Cruz main beach and boardwalk to the east and Cowell's to the south (with a disjoint view). In addition to typical beach response, these cameras are expected to capture the ephemeral river mouth bar behavior of the San Lorenzo River and the inter-annual appearance/disappearance of a large sandy lobe at Cowells in the leeward side of the Santa Cruz headland. 
+
+4. [Sunset State Beach](https://walrus.wr.usgs.gov/sunset/)  
+Port Watsonville, California  
+Owner: U.S. Geological Survey, Pacific Coastal & Marine Science Center  
+Contact: Shawn Harrison, srharrison@usgs.gov  
+Description: Two 5MP cameras overlook the Sunset State Beach, effectively imaging a 1km stretch of straight, intermediate, dynamic beach. Seasonal beach response includes shoreline retreat coupled with offshore bars in winter while the beach is replenished and straightened during summer. Cusps regularly form on this beach with wavelengths ranging from O(10m) to O(200m). 
+
+
+
+
 # Europe  
 1. Egmond - Coast3D  
 Location of site: Egmond aan Zee, The Netherlands  
