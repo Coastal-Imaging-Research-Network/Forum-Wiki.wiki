@@ -1,3 +1,6 @@
+Designed by Shawn Harrison and Gerry Hatcher, USGS  
+Contact: srharrison@usgs.gov  
+
 # Background  
 This station design was inspired by a [talk](ftp://cil-ftp.oce.orst.edu/pub/ArgusMeetings/2016-Duck/Day2/1_StanleyArgus12.pptx) by John Stanley at the [2016 Argus workshop](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/2016-Argus-Workshop) on how to make a low-cost, high-quality Argus system. 
 
@@ -37,8 +40,9 @@ The control contents were all stuffed into a small weatherproof box and mounted 
 
 Solar shades for the camera enclosures and control box were made by cutting and bending thin aluminum sheet scraps and seem to work well. 
 
-The fully installed stations look like this: 
-Dream Inn:
+The fully installed stations look like this:   
+Dream Inn:  
+
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/miniArgusImages/DreamInnStation.jpg)
 
 and Sunset:  
