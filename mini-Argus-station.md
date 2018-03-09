@@ -27,7 +27,7 @@ Following John Stanley's advice and using the [station design tool](https://gith
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/miniArgusImages/FujinonLenses.jpg)
 
 
-To control the cameras, I chose to use the Odroid XU4 by HardKernel - a 32bit 8-core 2GHz ARM based single-board computer running Ubuntu 16.04. It has two USB3 ports and a GigE port, perfect for a camera station. I modified the Odroid with a Homonoid case to help with heat management: 
+To control the cameras, I chose to use the Odroid XU4 by HardKernel - a 32bit 8-core 2GHz ARM based single-board computer running Ubuntu 16.04. It has two USB3 ports and a GigE port, perfect for a camera station. I modified the Odroid with a Homonoid case to help with heat management. We initially thought that we'd need to use a single odroid for each camera included at the station, but I've been able to run two 5mp cameras with 1 odroid without dropping many frames. John Stanley's Argus3.2 code 'hotm' is used to control the camera streams (calling registers in the FlyCapture2 API), take photos, collect image products, and gather timestacks.  
 
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/miniArgusImages/OdroidsFront.jpg)![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/miniArgusImages/OdroidsBack.jpg)![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/miniArgusImages/OdroidHomonoid.jpg)
 
@@ -42,7 +42,6 @@ Solar shades for the camera enclosures and control box were made by cutting and 
 
 The fully installed stations look like this:   
 Dream Inn:  
-
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/miniArgusImages/DreamInnStation.jpg)
 
 and Sunset:  
