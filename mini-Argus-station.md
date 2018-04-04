@@ -52,18 +52,17 @@ and Sunset:
 ![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/miniArgusImages/SunsetStation3.jpg)  
 
 ## Example Imagery
-
 Oblique Timex: 
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/tree/master/images/miniArgusImages/1518037201.cx.Obliquetimex.jpg)
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/miniArgusImages/1518037201.cx.Obliquetimex.jpg)
 
 Rectified Timex: 
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/tree/master/images/miniArgusImages/1518037201.cx.Rectitimex.jpg)
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/miniArgusImages/1518037201.cx.Rectitimex.jpg)
 
 Runup: 
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/tree/master/images/miniArgusImages/pixInst.1518037200.c1.runup0.jpg)
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/miniArgusImages/pixInst.1518037200.c1.runup0.jpg)
 
 vBar:
-![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/tree/master/images/miniArgusImages/pixInst.1518037200.c1.vBar210.jpg)
+![](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/miniArgusImages/pixInst.1518037200.c1.vBar210.jpg)
 
 
 
