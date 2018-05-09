@@ -11,9 +11,10 @@ Controller: Odroid-XU4 running Ubuntu Mate 16.04 (OS on 64GB eMMC chip and data 
 LAN Hub: Netgear Prosafe GS105 5-port GigE hub  
 Power: 12VDC lead-acid battery with 5VDC step-down converter to Odroid (connected to battery tender or solar controller and 80W panel(s))  
 Network: Verizon 4G with static IP, Cradlepoint IBR600B modem/router  
-WebRelay for power cycling
+Control relay for power cycling, I like the X-410 from Xytronix (ControlByWeb)  
 Camera housings: APG 24C-AH with 7” and 8.5” barrels  
-
+cables: ethernet, usb3.0, power  
+misc. hardware for mounting structure  
 
 # Description  
 The cameras+lenses are each housed in a weatherproof housing entered by two cables: a GPIO power cable and a cat6 ethernet cable. The guts of the system are housed in a separate weatherproof box which can be mounted several meters from the cameras. The cameras are both controlled by a single Odroid XU4 running Ubuntu Mate linux. John Stanley’s Argus demon “hotm” is used to manage the camera settings, video streams, image capture and processing images into image products and stacks. Dumps, products and stacks are stored on the data archive, while products and stacks are transferred to the office via rsync over ssh. The office computer automatically rectifies, merges, feature detects, processes stacks (e.g. cBathy), etc using matlab and task scheduler. 
