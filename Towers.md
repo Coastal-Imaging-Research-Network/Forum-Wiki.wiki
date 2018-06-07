@@ -13,6 +13,7 @@ Towers can be purchased from [this vendor](http://www.tashtowers.com/tower-trail
 
 [Blue Sky Mast](http://blueskymast.com/)
 ![Blue Sky Mast](http://1iw4rl43ow1k1eodoj3h1ff2.wpengine.netdna-cdn.com/wp-content/themes/blueskymast/images/mast-systems/overview-al2.png)
+[2017 Published Price list (PDF)](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/blob/master/images/BlueSkyMast_Published%20Pricing%20List%202017.pdf)
 * Used in John Stanley's Oysterville, WA Argus System
 
 [[ ← Previous topic: Mounting Platforms | Mounting Platforms ]] |  [[Next topic: FOV and Lenses → | FOV and Lenses ]]  
