@@ -17,5 +17,7 @@ Will alternate organizations!
 * Q&A (10 minutes)
 * Closing, opportunities to announce any job/internship opportunities (please send to meeting coordinator prior to meeting close) (5 minutes)
 
-**After each Webinar, slides will be uploaded here!**
+**After each Webinar, slides will be uploaded [here](https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/tree/master/CIRNWebinarSeries)!**
+
+The first CIRN webinar took place on 12 February 2019 at 11AM ET. 
 
