@@ -7,7 +7,7 @@ To reconnect, share upcoming news, increase community participation in repositor
 The second Tuesday of every month, alternating between 11 AM ET and 5 PM ET to allow for as much global participation as possible!
 
 **Hosts:**
-Will alternate organizations!
+Will alternate each month!
 
 **General Meeting Structure:**
 * Welcome (5 minutes)
