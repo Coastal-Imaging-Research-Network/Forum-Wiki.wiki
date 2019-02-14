@@ -1,6 +1,6 @@
 # Welcome to the CIRN Monthly Webinars!
 
-**Purpose: **
+**Purpose:**
 To reconnect, share upcoming news, increase community participation in repository decisions/updates, and allow a forum for Q&A’s.
 
 **Time:**
