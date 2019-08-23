@@ -78,9 +78,11 @@ I've found that using a period of 500185 microseconds puts the timing almost dea
 unsigned long now;
 unsigned long interval;
 unsigned long snap;
-String        inputString = "";
-boolean       stringComplete = false;
+String inputString = "";
+boolean stringComplete = false;
 unsigned long temp;
+int ports[] = {4,5,6,7,8,9,10,11,12,0};
+int ii;
 
 // initializations
 void setup() {
@@ -96,35 +98,29 @@ void setup() {
   // reserve 100 characters in my input string
   inputString.reserve(100);
 
-  // set all three digital pins to output
-  pinMode( 4, OUTPUT );
-  pinMode( 5, OUTPUT );
-  pinMode( 6, OUTPUT );
+  // set all digital pins to output
+  for( ii=0; ports[ii]>0; ii++ ) {
+    pinMode( ports[ii], OUTPUT );
+    digitalWrite( ports[ii], HIGH );
+  }
   // plus the on-board LED
   pinMode( 13, OUTPUT );
 
-  // set to the default HIGH
-  digitalWrite( 4, HIGH );
-  digitalWrite( 5, HIGH );
-  digitalWrite( 6, HIGH );
   // turn off LED
   digitalWrite( 13, LOW );
 
   // when is now?
   now = micros();
   // and default interval of 500,000 microseconds
-  interval = 500000;
+  interval = 500259;
 
 }
 
 
 void loop() {
 
-  // a temporary timer to set pulse length
-  snap = micros();
-
-  // if we haven't reached our interval yet, nothing
-  if ( (snap - now) < interval ) {
+  // if we haven't reached out interval yet, nothing
+  if ( (micros() - now) < interval ) {
     ;
   }
   // otherwise, send pulse
@@ -137,20 +133,20 @@ void loop() {
     digitalWrite( 13, HIGH );
 
     // and send out our active low pulse
-    digitalWrite( 4, LOW );
-    digitalWrite( 5, LOW );
-    digitalWrite( 6, LOW );
+    for( ii=0; ports[ii]>0; ii++ )
+      digitalWrite( ports[ii], LOW );
 
+    // a temporary timer to set pulse length
+    snap = micros();
 
-    // wait 200 micros for trigger pulse
-    while ( (micros() - snap) < 200 ) {
+    // wait 100 micros for trigger pulse
+    while ( (micros() - snap) < 100 ) {
       ;
     }
 
     // and go back HIGH
-    digitalWrite( 4, HIGH );
-    digitalWrite( 5, HIGH );
-    digitalWrite( 6, HIGH );
+    for( ii=0; ports[ii]>0; ii++ )
+      digitalWrite( ports[ii], HIGH );
 
     // wait 5 ms for the LED flash
     while ( (micros() - snap) < 5000 ) {
@@ -210,6 +206,7 @@ void loop() {
   }
 
 }
+
 
 
 [[ ← Previous topic: Triggers | Triggers ]] | [[Next topic: Testing Your Trigger Generator → | Testing-Your-Trigger-Generator ]] 
