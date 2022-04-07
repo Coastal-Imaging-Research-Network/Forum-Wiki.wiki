@@ -1,0 +1,2 @@
+
+Collaboration and consistency are key in properly maintaining a GitHub repository. In this section, a variety of GitHub best practices and guidlines will be discussed in order to help you maintain a clean repository and effectively work with others.
