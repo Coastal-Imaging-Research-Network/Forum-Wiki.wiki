@@ -4,7 +4,7 @@ Collaboration and consistency are key in properly maintaining a GitHub repositor
 * [GitHub workflow overview](GitHub-workflow-overview)
 * [Using teams & roles](Using-teams-and-roles)
 * [Issues](Issues)
-* [Testing and review](Testing-and-review)
+* [Testing & review](Testing-and-review)
 * [Code requirements](Code-requirements)
 * [General guidance](General-guidance)
 * [Admin](Admin)
